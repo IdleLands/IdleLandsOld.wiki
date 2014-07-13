@@ -98,3 +98,5 @@ door.open | when user is inside an open door
 door.closed | when user is at a closed door
 door.locked | when user is at a locked door
 level.down | when the user levels down
+area.enter | when the user enters a new area
+area.leave | when the user leaves an area into a new one, or the wilderness.
