@@ -15,4 +15,5 @@ mp |self, baseMp
 special | self, baseSpecial
 combatEndXpGain | self, opposingParty, baseCombatEndXpGain
 combatEndXpLoss | self, baseCombatEndXpLoss
+itemFindRangeMultiplier | self, itemFindRangeMultiplier
 ```
