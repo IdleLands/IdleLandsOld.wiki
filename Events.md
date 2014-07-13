@@ -4,7 +4,9 @@ Here are the out of combat (OOC) events that are triggered:
 
 Event | Triggered | Arguments
 ----- | --------- | ---------
-level.up | On levelUp | none
+xp.gain | when gaining XP | xpGained
+xp.lose | when losing XP | xpLost
+level.up | On level up | none
 walk | Any time a step is made | none
 hit.wall | Any time a wall is walked into | none
 fall | Triggered by a map event (when a player "falls" down) | none
