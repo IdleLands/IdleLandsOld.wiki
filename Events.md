@@ -1,4 +1,4 @@
-Events are the driving force behind IdleLands. They can happen in or outside of combat. 
+Events are the driving force behind IdleLands. They can happen in or outside of combat. These can be bound to by a `Class` or a `Spell`, but take note that any spell effects binding to a duration are removed when battle is exited. 
 
 Here are the out of combat (OOC) events that are triggered:
 
