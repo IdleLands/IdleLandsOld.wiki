@@ -1,0 +1,100 @@
+Events are the driving force behind IdleLands. They can happen in or outside of combat. 
+
+Here are the out of combat (OOC) events that are triggered:
+
+Event | Triggered | Arguments
+----- | --------- | ---------
+level.up | On levelUp | none
+walk | Any time a step is made | none
+hit.wall | Any time a wall is walked into | none
+fall | Triggered by a map event (when a player "falls" down) | none
+teleport | Triggered by a map event (when a player enters a teleporter) | none
+ascend | Triggered when going up stairs | none
+descend | Triggered when going down stairs | none
+yesno | Triggered upon a yesno decision, not currently used | none
+on.water | Triggered while walking on water | none
+on.fire | Triggered while walking on fire | none
+on.ice | Triggered while walking on ice | none
+on.swamp | Triggered while walking on swamp | none
+on.grass | Triggered while walking on grass | none
+on.path | Triggered while walking on path | none
+on.force | Triggered while walking on forest | none
+
+Here are the in-combat events that are triggered:
+
+Event | Triggered | Arguments
+----- | --------- | ---------
+self.kill | when self kills target | defender
+ally.kill | when ally kills target | attacker, defender
+enemy.kill | when any non-team entity kills target | attacker, defender
+self.killed | when self dies | attacker
+ally.killed | when ally dies | defender, attacker
+enemy.killed | when any non-team entity dies | defender, attacker
+self.target | when self attacks target | defender
+ally.target | when ally attacks target | attacker, defender
+enemy.target | when any non-team entity attacks target | attacker, defender
+self.targeted | when self attacks target | defender
+ally.targeted | when ally attacks target | attacker, defender
+enemy.targeted | when any non-team entity attacks target | attacker, defender
+self.miss | when self misses target | defender
+ally.miss | when ally misses target | attacker, defender
+enemy.miss | when any non-team entity misses target | attacker, defender
+self.missed | when self is missed | defender
+ally.missed | when ally is missed | attacker, defender
+enemy.missed | when any non-team entity is missed | attacker, defender
+self.deflect | when self deflects an attack | defender
+ally.deflect | when ally deflects an attack | attacker, defender
+enemy.deflect | when any non-team entity deflects an attack | attacker, defender
+self.deflected | when self attack is deflected | defender
+ally.deflected | when ally attack is deflected | attacker, defender
+enemy.deflected | when any non-team entity attack is deflected | attacker, defender
+self.damage | when self damages target | defender, {type, damage}
+ally.damage | when ally damages target | attacker, defender, {type, damage}
+enemy.damage | when any non-team entity damages target | attacker, defender, {type, damage}
+self.damaged | when self is damaged | defender, {type, damage}
+ally.damaged | when ally is damaged | attacker, defender, {type, damage}
+enemy.damaged | when any non-team entity is damaged | attacker, defender, {type, damage}
+self.dodge | when self dodges | defender
+ally.dodge  | when ally dodges | attacker, defender
+enemy.dodge | when any non-team entity dodges | attacker, defender
+battle.start | when the battle starts | battleTurnOrder
+battle.end | when the battle ends | battleTurnOrder
+round.start | when a new round begins | battleTurnOrder
+round.end | when the current round ends | battleTurnOrder
+self.turn.start | when self turn starts | playersWhoseTurn
+ally.turn.start | when ally turn starts | playersWhoseTurn
+enemy.turn.start | when any non-team entity turn starts | playersWhoseTurn
+self.turn.end | when self turn ends | playersWhoseTurn
+ally.turn.end | when ally turn ends | playersWhoseTurn
+enemy.turn.end | when any non-team entity turn ends | playersWhoseTurn
+party.win | party receives this if they win | none
+party.lose | party receives this if they lose | none
+
+These events may be implemented in the future (or may already be, depending how out of date this documentation is):
+Event | Triggered
+----- | ---------
+heal (self, ally, enemy) | when doing hp restore
+healed (self, ally, enemy) | when hp restored
+energize (self, ally, enemy) | when doing mp restore
+energized (self, ally, enemy) | when mp restored
+drain (self, ally, enemy) | when doing hp drain (not necessarily healing drainer)
+drained (self, ally, enemy) | when hp drained
+osmose (self, ally, enemy) | when doing mp drain (not necessarily energizing drainer)
+osmosed (self, ally, enemy) | when mp drained
+vitiate (self, ally, enemy) | when doing mp damage
+vitiated (self, ally, enemy) | when mp damaged
+flee (self, ally, enemy) | when fleeing
+fled (self, ally, enemy) | when fled
+skill.use (self, ally, enemy) | when using a skill
+skill.used (self, ally, enemy) | when a skill is used (redundant?)
+skill.duration.begin (self, ally, enemy) | when a skill that has a duration > 0 begins
+skill.duration.end (self, ally, enemy) | when a skill with duration ends
+skill.physical.use (self, ally, enemy) | when a physical skill is used
+skill.physical.used (self, ally, enemy) | when a physical skill is (redundant?)
+skill.magical.use (self, ally, enemy) | when a magical skill is used
+skill.magical.used (self, ally, enemy) | when a magical skill is (redundant?)
+fly | when user flies ???
+door.open | when user is inside an open door
+door.closed | when user is at a closed door
+door.locked | when user is at a locked door
+level.down | when the user levels down
