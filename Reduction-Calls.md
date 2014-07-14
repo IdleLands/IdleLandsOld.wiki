@@ -16,4 +16,23 @@ special | self, baseSpecial
 combatEndXpGain | self, opposingParty, baseCombatEndXpGain
 combatEndXpLoss | self, baseCombatEndXpLoss
 itemFindRangeMultiplier | self, itemFindRangeMultiplier
+int | self, baseInt
+dex | self, baseDex
+con | self, baseCon
+wis | self, baseWis
+agi | self, baseAgi
+str | self, baseStr
+luck | self, baseLuck
+sentimentality | self, baseSentimentality
+piety | self, basePiety
+ice | self, baseIce
+fire | self, baseFire
+water | self, baseWater
+earth | self, baseEarth
+thunder | self, baseThunder
+icePercent | self, baseIcePercent
+firePercent | self, baseFirePercent
+waterPercent | self, waterPercent
+earthPercent | self, earthPercent
+thunderPercent | self, thunderPercent
 ```
