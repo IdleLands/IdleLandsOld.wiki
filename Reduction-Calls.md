@@ -18,6 +18,7 @@ special | self, baseSpecial
 combatEndXpGain | self, opposingParty, baseCombatEndXpGain
 combatEndXpLoss | self, baseCombatEndXpLoss
 itemFindRangeMultiplier | self, itemFindRangeMultiplier
+itemScore | self, itemFound, baseItemScore
 int | self, baseInt
 dex | self, baseDex
 con | self, baseCon
