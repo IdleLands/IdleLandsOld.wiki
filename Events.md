@@ -73,6 +73,7 @@ party.win | party receives this if they win | none
 party.lose | party receives this if they lose | none
 
 These events may be implemented in the future (or may already be, depending how out of date this documentation is):
+
 Event | Triggered
 ----- | ---------
 heal (self, ally, enemy) | when doing hp restore
