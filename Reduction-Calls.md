@@ -19,6 +19,7 @@ combatEndXpGain | self, opposingParty, baseCombatEndXpGain
 combatEndXpLoss | self, baseCombatEndXpLoss
 itemFindRangeMultiplier | self, itemFindRangeMultiplier
 itemScore | self, itemFound, baseItemScore
+eventModifier | eventPossiblyBeingRun
 int | self, baseInt
 dex | self, baseDex
 con | self, baseCon
