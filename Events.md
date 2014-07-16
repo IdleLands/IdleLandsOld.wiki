@@ -59,6 +59,36 @@ enemy.damaged | when any non-team entity is damaged | attacker, defender, {type,
 self.dodge | when self dodges | defender
 ally.dodge  | when ally dodges | attacker, defender
 enemy.dodge | when any non-team entity dodges | attacker, defender
+self.skill.use | when using a skill | defender, {skill}
+ally.skill.use | when ally uses a skill | attacker, defender, {skill}
+enemy.skill.use | when a non-team entity uses a skill | attacker, defender, {skill}
+self.skill.used | when a skill is used against self | attacker, {skill}
+ally.skill.used | when a skill is used against an ally | attacker, defender, {skill}
+enemy.skill.used | when a non-team entity uses a skill | attacker, defender, {skill}
+self.skill.physical.use | when using a physical skill | defender, {skill}
+ally.skill.physical.use | when ally uses a physical skill | attacker, defender, {skill}
+enemy.skill.physical.use | when a non-team entity uses a physical skill | attacker, defender, {skill}
+self.skill.physical.used | when a physical skill is used against self | attacker, {skill}
+ally.skill.physical.used | when a physical skill is used against an ally | attacker, defender, {skill}
+enemy.skill.physical.used | when a non-team entity uses a physical skill | attacker, defender, {skill}
+self.skill.magical.use | when using a magical skill | defender, {skill}
+ally.skill.magical.use | when ally uses a magical skill | attacker, defender, {skill}
+enemy.skill.magical.use | when a non-team entity uses a magical skill | attacker, defender, {skill}
+self.skill.magical.used | when a magical skill is used against self | attacker, {skill}
+ally.skill.magical.used | when a magical skill is used against an ally | attacker, defender, {skill}
+enemy.skill.magical.used | when a non-team entity uses a magical skill | attacker, defender, {skill}
+self.skill.duration.begin | when a skill that persists through more than one turn is cast by self | defender, {skill, turns}
+ally.skill.duration.begin | when a skill that persists through more than one turn is cast by an ally | attacker, defender, {skill, turns}
+enemy.skill.duration.begin | when a skill that persists through more than one turn is cast by a non-team entity | attacker, defender, {skill, turns}
+self.skill.duration.beginAt | when a skill that persists through more than one turn is cast at self | attacker, {skill, turns}
+ally.skill.duration.beginAt | when a skill that persists through more than one turn is cast at an ally | attacker, defender, {skill, turns}
+enemy.skill.duration.beginAt | when a skill that persists through more than one turn is cast at a non-team entity | attacker, defender, {skill, turns}
+self.skill.duration.end | when a skill that persists, cast by self, fades | defender, {skill}
+ally.skill.duration.end | when a skill that persists, cast by ally, fades | attacker, defender, {skill}
+enemy.skill.duration.end| when a skill that persists, cast by non-team entity, fades | attacker, defender, {skill}
+self.skill.duration.endAt | when a skill that persists, cast at self, fades | attacker, {skill, turns}
+ally.skill.duration.endAt | when a skill that persists, cast at ally, fades | attacker, defender, {skill}
+enemy.skill.duration.endAt | when a skill that persists, cast at non-team entity, fades | attacker, defender, {skill}
 battle.start | when the battle starts | battleTurnOrder
 battle.end | when the battle ends | battleTurnOrder
 round.start | when a new round begins | battleTurnOrder
@@ -88,14 +118,6 @@ vitiate (self, ally, enemy) | when doing mp damage
 vitiated (self, ally, enemy) | when mp damaged
 flee (self, ally, enemy) | when fleeing
 fled (self, ally, enemy) | when fled
-skill.use (self, ally, enemy) | when using a skill
-skill.used (self, ally, enemy) | when a skill is used (redundant?)
-skill.duration.begin (self, ally, enemy) | when a skill that has a duration > 0 begins
-skill.duration.end (self, ally, enemy) | when a skill with duration ends
-skill.physical.use (self, ally, enemy) | when a physical skill is used
-skill.physical.used (self, ally, enemy) | when a physical skill is (redundant?)
-skill.magical.use (self, ally, enemy) | when a magical skill is used
-skill.magical.used (self, ally, enemy) | when a magical skill is (redundant?)
 fly | when user flies ???
 door.open | when user is inside an open door
 door.closed | when user is at a closed door
