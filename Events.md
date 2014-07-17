@@ -56,6 +56,24 @@ enemy.damage | when any non-team entity damages target | attacker, defender, {ty
 self.damaged | when self is damaged | defender, {type, damage}
 ally.damaged | when ally is damaged | attacker, defender, {type, damage}
 enemy.damaged | when any non-team entity is damaged | attacker, defender, {type, damage}
+self.heal | when self heals target | defender, {type, damage}
+ally.heal | when ally heals target | attacker, defender, {type, damage}
+enemy.heal | when any non-team entity heals target | attacker, defender, {type, damage}
+self.healed | when self is healed | defender, {type, damage}
+ally.healed | when ally is healed | attacker, defender, {type, damage}
+enemy.healed | when any non-team entity is healed | attacker, defender, {type, damage}
+self.vitiate | when self does MP damage to target | defender, {type, damage}
+ally.vitiate  | when ally does MP damage to target | attacker, defender, {type, damage}
+enemy.vitiate | when any non-team entity does MP damage to target | attacker, defender, {type, damage}
+self.vitiated | when self takes MP damage | defender, {type, damage}
+ally.vitiated | when ally takes MP damage | attacker, defender, {type, damage}
+enemy.vitiated  | when any non-team entity takes MP damage | attacker, defender, {type, damage}
+self.energize | when self restores targets MP | defender, {type, damage}
+ally.energize | when ally restores targets MP | attacker, defender, {type, damage}
+enemy.energize | when any non-team entity restores targets MP | attacker, defender, {type, damage}
+self.energized | when self has MP restored | defender, {type, damage}
+ally.energized | when ally has MP restored | attacker, defender, {type, damage}
+enemy.energized | when any non-team entity has MP restored | attacker, defender, {type, damage}
 self.dodge | when self dodges | defender
 ally.dodge  | when ally dodges | attacker, defender
 enemy.dodge | when any non-team entity dodges | attacker, defender
@@ -106,16 +124,10 @@ These events may be implemented in the future (or may already be, depending how 
 
 Event | Triggered
 ----- | ---------
-heal (self, ally, enemy) | when doing hp restore
-healed (self, ally, enemy) | when hp restored
-energize (self, ally, enemy) | when doing mp restore
-energized (self, ally, enemy) | when mp restored
 drain (self, ally, enemy) | when doing hp drain (not necessarily healing drainer)
 drained (self, ally, enemy) | when hp drained
 osmose (self, ally, enemy) | when doing mp drain (not necessarily energizing drainer)
 osmosed (self, ally, enemy) | when mp drained
-vitiate (self, ally, enemy) | when doing mp damage
-vitiated (self, ally, enemy) | when mp damaged
 flee (self, ally, enemy) | when fleeing
 fled (self, ally, enemy) | when fled
 fly | when user flies ???
