@@ -6,6 +6,10 @@ Event | Triggered | Arguments
 ----- | --------- | ---------
 xp.gain | when gaining XP | xpGained
 xp.lose | when losing XP | xpLost
+gold.gain | when gaining gold | goldGained
+gold.lose | when losing gold | goldLost
+party.join | when joining a party | none
+party.leave | when leaving a party | none
 level.up | On level up | none
 walk | Any time a step is made | none
 hit.wall | Any time a wall is walked into | none
@@ -21,6 +25,16 @@ on.swamp | Triggered while walking on swamp | none
 on.grass | Triggered while walking on grass | none
 on.path | Triggered while walking on path | none
 on.force | Triggered while walking on forest | none
+event | Triggered when an event happens | eventThatHappens
+event.blessXp | Triggered when blessXp event happens | {xp, xpr, xpp}
+event.forsakeXp | Triggered when forsakeXp event happens | {xp, xpr, xpp}
+event.blessGold | Triggered when blessGold event happens | {gold, goldr}
+event.forsakeGold | Triggered when forsakeGold event happens | {gold, goldr}
+event.blessItem | Triggered when blessItem event happens | item, itemBoost
+event.forsakeItem | Triggered when forsakeItem event happens | item, itemBoost
+event.findItem | Triggered when findItem happens and player keeps the item | item
+event.sellItem | Triggered when findItem happens and player sells the item | item, value
+event.enchant | Triggered when enchant event happens | item, enchantLevel
 
 Here are the in-combat events that are triggered:
 
