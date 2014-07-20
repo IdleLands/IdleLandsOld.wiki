@@ -21,6 +21,7 @@ itemFindRangeMultiplier | self, itemFindRangeMultiplier
 itemScore | self, itemFound, baseItemScore
 eventModifier | eventPossiblyBeingRun
 eventFumble | chanceOfEventFumbling
+skillCrit | self, spellBeingCast, targettingWhom, baseSkillCrit
 int | self, baseInt
 dex | self, baseDex
 con | self, baseCon
