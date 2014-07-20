@@ -20,6 +20,7 @@ combatEndXpLoss | self, baseCombatEndXpLoss
 itemFindRangeMultiplier | self, itemFindRangeMultiplier
 itemScore | self, itemFound, baseItemScore
 eventModifier | eventPossiblyBeingRun
+eventFumble | chanceOfEventFumbling
 int | self, baseInt
 dex | self, baseDex
 con | self, baseCon
