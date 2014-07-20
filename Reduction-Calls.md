@@ -22,6 +22,7 @@ itemScore | self, itemFound, baseItemScore
 eventModifier | eventPossiblyBeingRun
 eventFumble | chanceOfEventFumbling
 skillCrit | self, spellBeingCast, baseSkillCrit
+itemSellMultiplier | self, itemBeingSold, baseItemSellMultiplier
 int | self, baseInt
 dex | self, baseDex
 con | self, baseCon
