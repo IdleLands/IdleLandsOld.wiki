@@ -23,6 +23,7 @@ eventModifier | eventPossiblyBeingRun
 eventFumble | chanceOfEventFumbling
 skillCrit | self, spellBeingCast, baseSkillCrit
 itemSellMultiplier | self, itemBeingSold, baseItemSellMultiplier
+partyScore | self, basePartyScore
 int | self, baseInt
 dex | self, baseDex
 con | self, baseCon
