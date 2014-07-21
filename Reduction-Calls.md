@@ -37,6 +37,15 @@ ice | self, baseIce
 fire | self, baseFire
 water | self, baseWater
 earth | self, baseEarth
+intPercent | self, baseIntPercent
+dexPercent | self, baseDexPercent
+conPercent | self, baseConPercent
+wisPercent | self, baseWisPercent
+agiPercent | self, baseAgiPercent
+strPercent | self, baseStrPercent
+luckPercent | self, baseLuck
+sentimentalityPercent | self, baseSentimentality
+pietyPercent | self, basePiety
 thunder | self, baseThunder
 icePercent | self, baseIcePercent
 firePercent | self, baseFirePercent
