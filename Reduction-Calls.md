@@ -43,9 +43,9 @@ conPercent | self, baseConPercent
 wisPercent | self, baseWisPercent
 agiPercent | self, baseAgiPercent
 strPercent | self, baseStrPercent
-luckPercent | self, baseLuck
-sentimentalityPercent | self, baseSentimentality
-pietyPercent | self, basePiety
+luckPercent | self, baseLuckPercent
+sentimentalityPercent | self, baseSentimentalityPercent
+pietyPercent | self, basePietyPercent
 thunder | self, baseThunder
 icePercent | self, baseIcePercent
 firePercent | self, baseFirePercent
