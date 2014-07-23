@@ -24,6 +24,7 @@ eventFumble | chanceOfEventFumbling
 skillCrit | self, spellBeingCast, baseSkillCrit
 itemSellMultiplier | self, itemBeingSold, baseItemSellMultiplier
 partyScore | self, basePartyScore
+canAct | self, baseCanAct
 int | self, baseInt
 dex | self, baseDex
 con | self, baseCon
