@@ -5,3 +5,4 @@ Deity | What they rule
 Kirierath | The Goddess of Riches
 Ishkalorht | The God of Rampage and Brawling
 Shashkajze | The God of Items
+Pelor |The God of the Sun
