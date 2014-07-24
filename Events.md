@@ -25,6 +25,10 @@ on.swamp | Triggered while walking on swamp | none
 on.grass | Triggered while walking on grass | none
 on.path | Triggered while walking on path | none
 on.force | Triggered while walking on forest | none
+trainer.ignore | Triggered when ignoring at trainer | trainerClsas
+trainer.speak | Triggered when speaking to a class trainer | trainerClass
+trainer.isAlready | Triggered when stopping at a trainer with a class you already are | trainerClass
+profession.change | Triggered when changing professions | oldProf, newProf
 event | Triggered when an event happens | eventThatHappens
 event.blessXp | Triggered when blessXp event happens | {xp, xpr, xpp}
 event.forsakeXp | Triggered when forsakeXp event happens | {xp, xpr, xpp}
@@ -35,6 +39,7 @@ event.forsakeItem | Triggered when forsakeItem event happens | item, itemBoost
 event.findItem | Triggered when findItem happens and player keeps the item | item
 event.sellItem | Triggered when findItem happens and player sells the item | item, value
 event.enchant | Triggered when enchant event happens | item, enchantLevel
+event.flipStat | Triggered when flipStat event happens | item, stat
 
 Here are the in-combat events that are triggered:
 
