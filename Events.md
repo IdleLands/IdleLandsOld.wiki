@@ -25,7 +25,7 @@ on.swamp | Triggered while walking on swamp | none
 on.grass | Triggered while walking on grass | none
 on.path | Triggered while walking on path | none
 on.force | Triggered while walking on forest | none
-trainer.ignore | Triggered when ignoring at trainer | trainerClsas
+trainer.ignore | Triggered when ignoring at trainer | trainerClass
 trainer.speak | Triggered when speaking to a class trainer | trainerClass
 trainer.isAlready | Triggered when stopping at a trainer with a class you already are | trainerClass
 profession.change | Triggered when changing professions | oldProf, newProf
