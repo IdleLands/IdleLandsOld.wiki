@@ -11,6 +11,7 @@ beatDodge | self, baseBeatDodgeValue
 hit | self, baseHitValue
 beatHit | self, baseBeatHitValue
 damage | self, baseDamageValue
+minDamage | self, baseMinDamageValue
 physicalAttackChance | self, basePhysicalAttackChance
 hp | self, baseHp
 mp |self, baseMp
