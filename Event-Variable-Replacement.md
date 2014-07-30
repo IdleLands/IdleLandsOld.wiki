@@ -7,6 +7,10 @@ Variable | Expansion
 %himher  | the gender of the player involved in the event, in the form of "him", "her", or "theirs"
 %hishers | the gender of the player involved in the event, in the form of "his", "hers", or "theirs"
 %she     | the gender of the player involved in the event, in the form of "he", "she", or "it"
+%Hisher  | the gender of the player involved in the event, in the form of "His", "Her", or "Their"
+%Himher  | the gender of the player involved in the event, in the form of "Him", "Her", or "Theirs"
+%Hishers | the gender of the player involved in the event, in the form of "His", "Hers", or "Theirs"
+%She     | the gender of the player involved in the event, in the form of "He", "She", or "It"
 %item    | the name of the item specified passed in as `extra.item` (just the string, not the whole item object)
 %xp      | the amount of XP involved in the event, passed in as `extra.xp`
 %gold    | the amount of gold involved in the event, passed in as `extra.gold`
