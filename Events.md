@@ -74,6 +74,12 @@ combat.enemy.damage | when any non-team entity damages target | attacker, defend
 combat.self.damaged | when self is damaged | defender, {type, damage}
 combat.ally.damaged | when ally is damaged | attacker, defender, {type, damage}
 combat.enemy.damaged | when any non-team entity is damaged | attacker, defender, {type, damage}
+combat.self.critical | when self criticals target | defender, {damage}
+combat.ally.critical | when ally criticals target | attacker, defender, {damage}
+combat.enemy.critical | when any non-team entity criticals target | attacker, defender, {damage}
+combat.self.criticalled | when self is criticalled | defender, {damage}
+combat.ally.criticalled | when ally is criticalled | attacker, defender, {damage}
+combat.enemy.criticalled | when any non-team entity is criticalled | attacker, defender, {damage}
 combat.self.heal | when self heals target | defender, {type, damage}
 combat.ally.heal | when ally heals target | attacker, defender, {type, damage}
 combat.enemy.heal | when any non-team entity heals target | attacker, defender, {type, damage}
