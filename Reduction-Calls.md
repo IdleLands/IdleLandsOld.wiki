@@ -28,6 +28,7 @@ partyScore | self, basePartyScore
 damageTaken | self, attacker, damage, skillType, statType
 cantAct | self, baseCantAct
 cantActMessages | self, baseCantActMessages
+fleePercent | self, baseFleePercent
 int | self, baseInt
 dex | self, baseDex
 con | self, baseCon
