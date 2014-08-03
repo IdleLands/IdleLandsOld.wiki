@@ -30,6 +30,10 @@ cantAct | self, baseCantAct
 cantActMessages | self, baseCantActMessages
 fleePercent | self, baseFleePercent
 partyLeavePercent | self, basePartyLeavePercent
+gold | self, baseGoldGained
+goldPercent | self, baseGoldPercent
+xp | self, baseXpGained
+xpPercent | self, baseXpPercent
 int | self, baseInt
 dex | self, baseDex
 con | self, baseCon
