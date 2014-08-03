@@ -32,6 +32,7 @@ cantActMessages | self, baseCantActMessages
 fleePercent | self, baseFleePercent
 criticalChance | self, baseCriticalChance
 partyLeavePercent | self, basePartyLeavePercent
+classChangePercent | self, potentialClass, baseClassChangePercent
 gold | self, baseGoldGained
 goldPercent | self, baseGoldPercent
 xp | self, baseXpGained
