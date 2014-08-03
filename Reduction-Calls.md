@@ -20,6 +20,7 @@ combatEndXpGain | self, opposingParty, baseCombatEndXpGain
 combatEndXpLoss | self, baseCombatEndXpLoss
 itemFindRangeMultiplier | self, itemFindRangeMultiplier
 itemScore | self, itemFound, baseItemScore
+itemReplaceChancePercent | self, baseItemReplaceChancePercent
 eventModifier | eventPossiblyBeingRun
 eventFumble | chanceOfEventFumbling
 skillCrit | self, spellBeingCast, baseSkillCrit
