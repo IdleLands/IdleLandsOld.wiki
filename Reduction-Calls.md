@@ -30,6 +30,7 @@ damageTaken | self, attacker, damage, skillType, statType
 cantAct | self, baseCantAct
 cantActMessages | self, baseCantActMessages
 fleePercent | self, baseFleePercent
+criticalChance | self, baseCriticalChance
 partyLeavePercent | self, basePartyLeavePercent
 gold | self, baseGoldGained
 goldPercent | self, baseGoldPercent
