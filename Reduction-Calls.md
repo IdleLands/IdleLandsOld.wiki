@@ -12,6 +12,7 @@ hit | self, baseHitValue
 beatHit | self, baseBeatHitValue
 damage | self, baseDamageValue
 minDamage | self, baseMinDamageValue
+criticalChance | self, baseCriticalChance
 physicalAttackChance | self, basePhysicalAttackChance
 hp | self, baseHp
 mp |self, baseMp
@@ -19,19 +20,19 @@ combatEndXpGain | self, opposingParty, baseCombatEndXpGain
 combatEndXpLoss | self, baseCombatEndXpLoss
 itemFindRangeMultiplier | self, itemFindRangeMultiplier
 itemScore | self, itemFound, baseItemScore
+totalItemScore | none
 itemReplaceChancePercent | self, baseItemReplaceChancePercent
-eventModifier | eventPossiblyBeingRun
 eventFumble | chanceOfEventFumbling
 skillCrit | self, spellBeingCast, baseSkillCrit
 itemSellMultiplier | self, itemBeingSold, baseItemSellMultiplier
 partyScore | self, basePartyScore
-damageTaken | self, attacker, damage, skillType, statType
+damageTaken | self, attacker, damage, skillType, skillUsed, statType
 cantAct | self, baseCantAct
 cantActMessages | self, baseCantActMessages
 fleePercent | self, baseFleePercent
-criticalChance | self, baseCriticalChance
 partyLeavePercent | self, basePartyLeavePercent
 classChangePercent | self, potentialClass, baseClassChangePercent
+alignment | self, baseAlignmentScore
 
 Each of the following stats has both a reduction call, and a reductionPercent (both accepting the arguments `self, stat` or `self, statPercent` respectively) call:
 * str
