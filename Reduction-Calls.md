@@ -32,36 +32,40 @@ fleePercent | self, baseFleePercent
 criticalChance | self, baseCriticalChance
 partyLeavePercent | self, basePartyLeavePercent
 classChangePercent | self, potentialClass, baseClassChangePercent
-gold | self, baseGoldGained
-goldPercent | self, baseGoldPercent
-xp | self, baseXpGained
-xpPercent | self, baseXpPercent
-int | self, baseInt
-dex | self, baseDex
-con | self, baseCon
-wis | self, baseWis
-agi | self, baseAgi
-str | self, baseStr
-luck | self, baseLuck
-sentimentality | self, baseSentimentality
-piety | self, basePiety
-ice | self, baseIce
-fire | self, baseFire
-water | self, baseWater
-earth | self, baseEarth
-intPercent | self, baseIntPercent
-dexPercent | self, baseDexPercent
-conPercent | self, baseConPercent
-wisPercent | self, baseWisPercent
-agiPercent | self, baseAgiPercent
-strPercent | self, baseStrPercent
-luckPercent | self, baseLuckPercent
-sentimentalityPercent | self, baseSentimentalityPercent
-pietyPercent | self, basePietyPercent
-thunder | self, baseThunder
-icePercent | self, baseIcePercent
-firePercent | self, baseFirePercent
-waterPercent | self, waterPercent
-earthPercent | self, earthPercent
-thunderPercent | self, thunderPercent
 ```
+
+Each of the following stats has both a reduction call, and a reductionPercent (both accepting the arguments `self, stat` or `self, statPercent` respectively) call:
+* str
+* int
+* dex
+* wis
+* agi
+* con
+* luck
+* ice
+* fire
+* water
+* earth
+* thunder
+* holy
+* energy
+* heal
+* gold
+* xp
+* sentimentality
+* piety
+
+Each of the item effects also has an associated reduction. In some cases they will return the number, in other cases, it will return `true/false`.
+
+Item Effect | Returns
+----------- | -------
+crit | int
+dance | bool
+deadeye | int
+defense | int
+glowing | int
+offense | int
+power | bool
+prone | bool
+silver | bool
+vorpal | due
