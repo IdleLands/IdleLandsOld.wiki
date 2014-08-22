@@ -6,8 +6,10 @@ Brave | Flee from combat once | You never flee from combat
 Clingy | Join 500 parties | You never leave parties
 Conservative | Use combat skills 1000 times | You focus more on physical attacks
 Devoted | Change classes 10 times | You never change classes
+Evil | No precondition | Evil aligned
 Explorer | Walk 100000 steps | All stats -10%, +5 XP on every `explorer` action
-Greedy | Gain gold 500 times | You gain and lose 15% more gold in events, and you also gain/lose 15% less XP
+Good | No precondition | Good aligned
+Greedy | Gain gold 25000 times | You gain and lose 15% more gold in events, and you also gain/lose 15% less XP
 Impartial | Leave 500 parties | You are more likely to leave parties
 LeeroyJenkins | Enter 1000 battles | INT/WIS -20%, STR/AGI +20%
 Magical | Equip 500 items | +5% INT/WIS, -5% STR/DEX, prioritize magical items, and you will not change to a non-magical class
