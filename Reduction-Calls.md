@@ -32,7 +32,6 @@ fleePercent | self, baseFleePercent
 criticalChance | self, baseCriticalChance
 partyLeavePercent | self, basePartyLeavePercent
 classChangePercent | self, potentialClass, baseClassChangePercent
-```
 
 Each of the following stats has both a reduction call, and a reductionPercent (both accepting the arguments `self, stat` or `self, statPercent` respectively) call:
 * str
