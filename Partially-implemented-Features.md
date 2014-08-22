@@ -1,9 +1,10 @@
 Combat
 ------
-Prone Skill
-Sentimentality
-Piety
+* Prone Skill
+* Sentimentality
+* Piety
 
 Out of Combat
 -------------
-Alignment Usage
+* Alignment Usage
+* Gold
