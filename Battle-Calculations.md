@@ -11,7 +11,7 @@ To Hit (rolled by attacker) | (DEX + STR) / 2
 Negate Hit (rolled by defender) | (DEX + AGI + CON) / 3
 Dodge (rolled by defender) | AGI
 Negate Dodge (rolled by attacker) | DEX + STR + AGI + WIS + CON + INT
-Critical Hit (rolled by attacker) | 1 + LUCK
+Critical Hit (rolled by attacker) | 1 + (LUCK + DEX) / 2
 Minimum Damage | 1
 Maximum Damage | maximum(10, STR)
 
