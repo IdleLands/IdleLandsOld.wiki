@@ -2,10 +2,10 @@ What's in a name? Or more specifically, how do the stats of Idle Lands work? Her
 
 Note: all stats are used when calculating your chance to beat the targets dodge roll
 
-* STR - this directly affects your max damage, and how much physical damage you do.
-* CON - this directly affects your max hp, as well as other defensive rolls you make in combat
-* AGI - this only aids your defensive rolls in combat
-* WIS - this is typically used for your healing rolls
-* DEX - this directly affects your to-hit chance
-* INT - this is typically used for your magical damage rolls
+* STR (Strength) - this directly affects your max damage, and how much physical damage you do.
+* CON (Constitution) - this directly affects your max hp, as well as other defensive rolls you make in combat
+* AGI (Agility) - this only aids your defensive rolls in combat
+* WIS (Wisdom) - this is typically used for your healing rolls
+* DEX (Dexterity) - this directly affects your to-hit chance
+* INT (Intelligence) - this is typically used for your magical damage rolls
 * Luck - this stat is not listed, but affects [many things](https://github.com/seiyria/IdleLands/wiki/Luck)
