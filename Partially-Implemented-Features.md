@@ -1,6 +1,5 @@
 Combat
 ------
-* Prone Skill
 * Sentimentality
 * Piety
 
