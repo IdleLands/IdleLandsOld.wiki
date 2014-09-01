@@ -8,7 +8,7 @@ If you roll between -negate-hit..0, other events can happen, whereas anywhere fr
 Calculation | Stats
 ----------- | -----
 To Hit (rolled by attacker) | (DEX + STR) / 2
-Negate Hit (rolled by defender) | (DEX + AGI + CON) / 3
+Negate Hit (rolled by defender) | (DEX + AGI + CON) / 6
 Dodge (rolled by defender) | AGI
 Negate Dodge (rolled by attacker) | DEX + STR + AGI + WIS + CON + INT
 Critical Hit (rolled by attacker) | 1 + (LUCK + DEX) / 2
