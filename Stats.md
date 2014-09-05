@@ -7,5 +7,5 @@ Note: all stats are used when calculating your chance to beat the targets dodge 
 * AGI (Agility) - this only aids your defensive rolls in combat
 * WIS (Wisdom) - this is typically used for your healing rolls
 * DEX (Dexterity) - this directly affects your to-hit chance
-* INT (Intelligence) - this is typically used for your magical damage rolls
+* INT (Intelligence) - this directly affects your max mp, and is typically used for your magical damage rolls
 * Luck - this stat is not listed, but affects [many things](https://github.com/seiyria/IdleLands/wiki/Luck)
