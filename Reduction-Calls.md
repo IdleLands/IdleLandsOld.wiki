@@ -18,7 +18,8 @@ hp | self, baseHp
 mp |self, baseMp
 combatEndXpGain | self, opposingParty, baseCombatEndXpGain
 combatEndXpLoss | self, baseCombatEndXpLoss
-itemFindRangeMultiplier | self, itemFindRangeMultiplier
+itemFindRange | self, baseItemFindRange
+itemFindRangeMultiplier | self, baseItemFindRangeMultiplier
 itemScore | self, itemFound, baseItemScore
 totalItemScore | none
 itemReplaceChancePercent | self, baseItemReplaceChancePercent
