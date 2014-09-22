@@ -2,7 +2,7 @@ Players can set strings that get emitted when they die, when they kill another e
 
 Here are some sample commands:
 ```
-!idle-string add web I am t3h b3st!!11!
-!idle-string add kill Neener neener, yer dead!
-!idle-string add death Alas, I am slain!
+/msg IdleMaster !idle-string add web I am t3h b3st!!11!
+/msg IdleMaster !idle-string add kill Neener neener, yer dead!
+/msg IdleMaster !idle-string add death Alas, I am slain!
 ```
