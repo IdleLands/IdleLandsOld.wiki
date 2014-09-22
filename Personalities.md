@@ -1,4 +1,4 @@
-Personalities can be added in IRC via `!idle-personality add <Personality>` (and removed with `!idle-personality remove <Personality>`.
+Personalities can be added in IRC via `/msg IdleMaster !idle-personality add <Personality>` (and removed with `/msg IdleMaster !idle-personality remove <Personality>`.
 
 Personality | Requirements | Details
 ----------- | ------------ | -------
