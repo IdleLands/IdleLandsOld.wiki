@@ -69,4 +69,4 @@ offense | int
 power | bool
 prone | bool
 silver | bool
-vorpal | due
+vorpal | bool
