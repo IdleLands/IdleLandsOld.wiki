@@ -2,6 +2,8 @@ Welcome!
 ========
 Idle Lands, while not very complex (since you just idle), does have some facets that players should know about. Most namely, right now, the fact that you can add **personalities** and **player strings**. 
 
+If you're interested in knowing specifically what each stat does, check out [this page](https://github.com/seiyria/IdleLands/wiki/Stats).
+
 Additionally, the community would appreciate if you give your feedback on [these issues](https://github.com/seiyria/IdleLands/labels/needs%20discussion) - they need some discussion so we can figure out the best way to implement them. If you have a feature suggestion, feel free to add it to the tracker!
 
 Player Strings
