@@ -21,3 +21,7 @@ FAQ
 **Q**: I have a negative stat, now I can't do anything, right?
 
 **A**: Wrong! Your negative stats are actually treated as a value of **1**. The website shows you your totals, not actual values.
+
+**Q**: Events aren't happening for me, why?!
+
+**A**: Relax. It's an idling game, something will happen to you eventually. Just give it some time! Low luck means a low chance to have an event.
