@@ -11,3 +11,13 @@ Player Strings
 Personalities
 =============
 [Personalities](https://github.com/seiyria/IdleLands/wiki/Personalities) are the current driving force that lets players control with a slight bit of granularity how their character is going to act. There are a plethora of personalities to choose from, but take care to read through the pre-requisites - not all personalities are free.
+
+FAQ
+===
+Q: How do I select a class?
+
+A: You don't. There are class trainers hanging out on the map, and if you meet one, you have a chance to become that class.
+
+Q: I have a negative stat, now I can't do anything, right?
+
+A: Wrong! Your negative stats are actually treated as a value of **1**. The website shows you your totals, not actual values.
