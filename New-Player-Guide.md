@@ -14,10 +14,10 @@ Personalities
 
 FAQ
 ===
-Q: How do I select a class?
+**Q**: How do I select a class?
 
-A: You don't. There are class trainers hanging out on the map, and if you meet one, you have a chance to become that class.
+**A**: You don't. There are class trainers hanging out on the map, and if you meet one, you have a chance to become that class.
 
-Q: I have a negative stat, now I can't do anything, right?
+**Q**: I have a negative stat, now I can't do anything, right?
 
-A: Wrong! Your negative stats are actually treated as a value of **1**. The website shows you your totals, not actual values.
+**A**: Wrong! Your negative stats are actually treated as a value of **1**. The website shows you your totals, not actual values.
