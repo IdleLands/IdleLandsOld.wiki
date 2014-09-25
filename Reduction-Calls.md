@@ -2,6 +2,7 @@ Reduction calls are calls that are made by `Character.personalityReduce` and can
 
 The evaluation order is always: `player.profession`, `player.personalities` (in no specific order), followed by `player.spellsAffectedBy` - meaning classes are the highest priority and can cancel anything out if they so choose to. Primarily this could be useful when determining item value, for example, a Mage doesn't really need Dex or Agi, but they prioritize Int. This means that they could value items only by Int (although it would be very unfair to do so!). This also means upon changing classes, values will change wildly, as will equipment. This is not necessarily a bad thing.
 
+## Reductions
 Here is a list of the existing reduction calls that can be used and the arguments they receive:
 
 Function | Arguments
@@ -35,6 +36,7 @@ partyLeavePercent | self, basePartyLeavePercent
 classChangePercent | self, potentialClass, baseClassChangePercent
 alignment | self, baseAlignmentScore
 
+## Stats
 Each of the following stats has both a reduction call, and a reductionPercent (both accepting the arguments `self, stat` or `self, statPercent` respectively) call:
 * str
 * int
@@ -56,6 +58,7 @@ Each of the following stats has both a reduction call, and a reductionPercent (b
 * sentimentality
 * piety
 
+## Item Effects
 Each of the item effects also has an associated reduction. In some cases they will return the number, in other cases, it will return `true/false`.
 
 Item Effect | Returns
