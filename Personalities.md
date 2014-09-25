@@ -1,5 +1,7 @@
 Personalities can be added in IRC via `/msg IdleMaster !idle-personality add <Personality>` (and removed with `/msg IdleMaster !idle-personality remove <Personality>`.
 
+**You can select as many personalities as you want!**
+
 Personality | Requirements | Details
 ----------- | ------------ | -------
 Brave | Flee from combat once | You never flee from combat
