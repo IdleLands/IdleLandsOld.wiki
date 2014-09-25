@@ -8,4 +8,8 @@ Note: all stats are used when calculating your chance to beat the targets dodge 
 * WIS (Wisdom) - this is typically used for your healing rolls
 * DEX (Dexterity) - this directly affects your to-hit chance
 * INT (Intelligence) - this directly affects your max mp, and is typically used for your magical damage rolls
-* Luck - this stat is not listed, but affects [many things](https://github.com/seiyria/IdleLands/wiki/Luck)
+* Luck - luck affects many things, such as:
+  * chance to be missed instead of doing a deflect
+  * event probability boost (more luck = more events
+  * critical hit chance
+  * chance for skills to be modified (instead of casting `fireball`, you might get `glacial fireball` instead)
