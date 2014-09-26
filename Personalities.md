@@ -4,20 +4,20 @@ Personalities can be added in IRC via `/msg IdleMaster !idle-personality add <Pe
 
 Personality | Requirements | Details
 ----------- | ------------ | -------
-Brave | Flee from combat once | You never flee from combat
+Brave | Flee from combat once | You never flee from combat, you lose 10% more XP if you lose in combat, you get +5% STR
 Clingy | Join 500 parties | You never leave parties
-Conservative | Use combat skills 1000 times | You focus more on physical attacks
+Conservative | Use combat skills 150 times | You focus more on physical attacks
 Devoted | Change classes 10 times | You never change classes
 Evil | No precondition | Evil aligned
 Explorer | Walk 100000 steps | All stats -10%, +5 XP on every `explorer` action
 Good | No precondition | Good aligned
-Greedy | Gain gold 25000 times | You gain and lose 15% more gold in events, and you also gain/lose 15% less XP
-Impartial | Leave 500 parties | You are more likely to leave parties
-LeeroyJenkins | Enter 1000 battles | INT/WIS -20%, STR/AGI +20%
-Magical | Equip 500 items | +5% INT/WIS, -5% STR/DEX, prioritize magical items, and you will not change to a non-magical class
+Greedy | Gain gold 10000 times | You gain and lose 15% more gold in events, and you also gain/lose 15% less XP
+Impartial | Leave 250 parties | You are more likely to leave parties
+LeeroyJenkins | Enter 250 battles | INT/WIS -20%, STR/AGI +20%
+Magical | Equip 50 items | +5% INT/WIS, -5% STR/DEX, prioritize magical items, and you will not change to a non-magical class
 Medic | Change classes 10 times | You will not change to a non-medic class
 Overkiller | Deal 5000 damage in one hit | Not yet implemented
-Pacifist | Flee from combat once | You always flee combat
-Physical | Equip 500 items | +5% STR/DEX, -5% INT/WIS, prioritize physical items, and you will not change to a non-physical class
+Pacifist | Flee from combat once | You always flee combat, you get +5% XP for all XP gain
+Physical | Equip 50 items | +5% STR/DEX, -5% INT/WIS, prioritize physical items, and you will not change to a non-physical class
 Seeker | Gain XP 100000 times | You gain and lose 15% more XP, and you also gain/lose 15% less gold
 Stingy | Equip 100 items | You never equip new items
