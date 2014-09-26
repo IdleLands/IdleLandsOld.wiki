@@ -1,6 +1,8 @@
 Welcome!
 ========
-Idle Lands, while not very complex (since you just idle), does have some facets that players should know about. Most namely, right now, the fact that you can add **personalities** and **player strings**. 
+The first thing every new player should do is register a character. That's pretty simple, just do `/msg IdleMaster !idle-register YourCharacterName`.
+
+Idle Lands, while not very complex (since you just idle), does have some other facets that players should know about. Most namely, right now, the fact that you can add **personalities** and **player strings**. 
 
 If you're interested in knowing specifically what each stat does, check out [this page](https://github.com/seiyria/IdleLands/wiki/Stats).
 
