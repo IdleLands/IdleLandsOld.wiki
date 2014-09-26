@@ -45,6 +45,8 @@ api().game.doEvent('Danret', 'enchant')
 api().game.doEvent('Danret', 'blessItem')
 ```
 
+For a full list of functions you can call from the terminal, [please check the API](https://github.com/seiyria/IdleLands/blob/master/src/system/API.coffee).
+
 **Please leave your game run for an hour or so in the console when you add a new class, spell, or otherwise, so the game can test it in numerous situations. You don't have to watch it, just make sure it doesn't crash.**
 
 ##Adding Spells, Personalities, or Classes
