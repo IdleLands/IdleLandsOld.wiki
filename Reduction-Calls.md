@@ -25,6 +25,7 @@ itemScore | self, itemFound, baseItemScore
 totalItemScore | none
 itemReplaceChancePercent | self, baseItemReplaceChancePercent
 eventFumble | chanceOfEventFumbling
+eventModifier | self, eventChosen, baseEventModifier
 skillCrit | self, spellBeingCast, baseSkillCrit
 itemSellMultiplier | self, itemBeingSold, baseItemSellMultiplier
 partyScore | self, basePartyScore
