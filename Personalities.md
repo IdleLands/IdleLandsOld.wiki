@@ -9,7 +9,7 @@ Clingy | Join 500 parties | You never leave parties
 Conservative | Use combat skills 150 times | You focus more on physical attacks
 Devoted | Change classes 10 times | You never change classes
 Evil | No precondition | Evil aligned
-Explorer | Walk 100000 steps | All stats -10%, +5 XP on every `explorer` action
+Explorer | Walk 100000 steps | All stats -10%, +5 XP on every `explorer` action, +50% to go up / down stairs
 Good | No precondition | Good aligned
 Greedy | Gain gold 10000 times | You gain and lose 15% more gold in events, and you also gain/lose 15% less XP
 Impartial | Leave 250 parties | You are more likely to leave parties
@@ -19,5 +19,8 @@ Medic | Change classes 10 times | You will not change to a non-medic class
 Overkiller | Deal 5000 damage in one hit | Not yet implemented
 Pacifist | Flee from combat once | You always flee combat, you get +5% XP for all XP gain
 Physical | Equip 50 items | +5% STR/DEX, -5% INT/WIS, prioritize physical items, and you will not change to a non-physical class
+ScaredOfTheDark | Walk up stairs 5 times | You will no longer go down stairs
 Seeker | Gain XP 100000 times | You gain and lose 15% more XP, and you also gain/lose 15% less gold
 Stingy | Equip 100 items | You never equip new items
+Teleshy | Take 5 teleports | Teleports scare you, so no more of those
+Wheelchair | Walk down stairs 5 times | You will no longer go up stairs, and are hesitant to go down stairs
