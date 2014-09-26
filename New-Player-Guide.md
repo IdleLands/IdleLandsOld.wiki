@@ -27,3 +27,7 @@ FAQ
 **Q**: Events aren't happening for me, why?!
 
 **A**: Relax. It's an idling game, something will happen to you eventually. Just give it some time! Low luck means a low chance to have an event.
+
+**Q**: I'm not making any progress! Am I doomed?
+
+**A**: **Absolutely not**. I run simulations for this game all the time, and players always, always make positive progress, no matter how long it takes. Hang in there!
