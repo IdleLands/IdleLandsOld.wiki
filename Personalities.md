@@ -7,6 +7,7 @@ Personality | Requirements | Details
 Brave | Flee from combat once | You never flee from combat, you lose 10% more XP if you lose in combat, you get +5% STR
 Clingy | Join 500 parties | You never leave parties
 Conservative | Use combat skills 150 times | You focus more on physical attacks
+ConsolationPrize | Die 50 times | You lose 10% max HP, but have a 10% chance to revive in combat at full health
 Devoted | Change classes 10 times | You never change classes
 Evil | No precondition | Evil aligned
 Explorer | Walk 100000 steps | All stats -10%, +5 XP on every `explorer` action, +50% to go up / down stairs
