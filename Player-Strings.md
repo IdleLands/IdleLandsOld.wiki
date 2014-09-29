@@ -1,4 +1,4 @@
-Players can set strings that get emitted when they die, when they kill another entity, and they can also have a tagline that shows up on the web interface. Strings are limited to 25 characters.
+Players can set strings that get emitted when they die, when they kill another entity, and they can also have a tagline that shows up on the web interface. Strings are limited to 100 characters.
 
 Here are some sample commands:
 ```
