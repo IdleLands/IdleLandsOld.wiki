@@ -6,7 +6,6 @@ crit | Critical chance +100*(crit modifiers present)
 dance | Dodging chance is doubled
 deadeye | Chance to overcome dodge is doubled
 defense | Dodge and hit avoid chance +10% per point of defense
-experienced | Add 5 xp to every action you take
 glowing | Dodge, overcome dodge, hit, overcome hit, damage, minimum damage +5% per point of glowing
 offense | Minimum damage, maximum damage, hit chance, overcome dodge chance + 10% per point of offense
 power | +10% maximum damage
