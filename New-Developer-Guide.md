@@ -26,23 +26,34 @@ While writing code, make sure it passes `coffeelint` -- the easy shortcut for th
 
 While running LocalTest.coffee, you may press [ENTER] to enter an interactive session. This will pause the execution and allow you to execute code. By calling `getWrapper()`, you will be able to access the IdleGameWrapper object. You can get a direct hold on the current game instance with `inst()` and a reference to the API object with `api()`.
 
+###Identifier vs. Name
+Some API functions require you pass an _identifier_ and not just a name. These functions are often ones that require the identifier to do some name-independent tasks (registration, login/logout, etc). For all console players, the identifier is `local-server/CharacterName`, ie, `local-server/Jeut`. When in doubt as to what a function accepts, check the signature in the [API](https://github.com/seiyria/IdleLands/blob/master/src/system/API.coffee).
+
 ###Examples
-####Change a player's gold
+####Change a player's info
+```js
+inst().playerManager.getPlayerByName('Danret').gainGold(100)            // add 100 gold
+inst().playerManager.getPlayerByName('Jeut').changeProfession('Jester') // change classes
+inst().playerManager.getPlayerByName('Xefe').levelUp()                  // force a levelup
 ```
-inst().playerManager.getPlayerByName('Danret').addGold(100)
-```
+For more player-related things, check the [Player class](https://github.com/seiyria/IdleLands/blob/master/src/character/player/Player.coffee).
 
 ####Force a battle to start
-```
-api().game.doGlobalEvent('battle')     # PvP battle
-api().game.doEvent('Danret', 'battle') # monster battle
+```js
+api().game.doGlobalEvent('battle')     // PvP battle
+api().game.doEvent('Danret', 'battle') // monster battle
 > A battle is raging...
 ```
 
 ####Cause any event to happen
-```
+```js
 api().game.doEvent('Danret', 'enchant')
 api().game.doEvent('Danret', 'blessItem')
+```
+
+####Teleport all players to the Mage trainer
+```js
+api().game.teleport.massLocation('mage')
 ```
 
 For a full list of functions you can call from the terminal, [please check the API](https://github.com/seiyria/IdleLands/blob/master/src/system/API.coffee).
