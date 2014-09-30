@@ -26,6 +26,9 @@ While writing code, make sure it passes `coffeelint` -- the easy shortcut for th
 
 While running LocalTest.coffee, you may press [ENTER] to enter an interactive session. This will pause the execution and allow you to execute code. By calling `getWrapper()`, you will be able to access the IdleGameWrapper object. You can get a direct hold on the current game instance with `inst()` and a reference to the API object with `api()`.
 
+###Game Speed
+Currently the game speed is set to 1ms, meaning it runs approximately 10000 times faster than the actual game in IRC. If you want to slow this down a bit (maybe to observe movement patterns, or just to slow it down a bit), modify the LocalTest file, near the top, DELAY_INTERVAL, and set that to the time interval you'd like to have. **Please do not commit changes to this file unless you're changing something else**.
+
 ###Identifier vs. Name
 Some API functions require you pass an _identifier_ and not just a name. These functions are often ones that require the identifier to do some name-independent tasks (registration, login/logout, etc). For all console players, the identifier is `local-server/CharacterName`, ie, `local-server/Jeut`. When in doubt as to what a function accepts, check the signature in the [API](https://github.com/seiyria/IdleLands/blob/master/src/system/API.coffee).
 
