@@ -2,7 +2,7 @@ Some prefixes or items (most often the prefix is the same as the effect it repre
 
 Effect | Combat
 ------ | ------
-aegis | Immune to crit
+aegis | Immune to crit (Not Yet Implemented)
 crit | Critical chance +100*(crit modifiers present)
 dance | Dodging chance is doubled
 deadeye | Chance to overcome dodge is doubled
