@@ -21,7 +21,7 @@ Medic | Change classes 10 times | You will not change to a non-medic class
 Overkiller | Deal 5000 damage in one hit | Not yet implemented
 Pacifist | Flee from combat once | You always flee combat, you get +5% XP for all XP gain
 Physical | Equip 50 items | +5% STR/DEX, -5% INT/WIS, prioritize physical items, and you will not change to a non-physical class
-ScaredOfTheDark | Walk up stairs 5 times | You will no longer go down stairs
+ScaredOfTheDark | Walk up stairs 5 times | You will no longer go down stairs, more likely to go up stairs
 Seeker | Gain XP 100000 times | You gain and lose 15% more XP, and you also gain/lose 15% less gold
 Stingy | Equip 100 items | You never equip new items
 Teleshy | Take 5 teleports | Teleports scare you, so no more of those
