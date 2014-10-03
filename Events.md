@@ -141,8 +141,8 @@ combat.enemy.turn.start | when any non-team entity turn starts | playersWhoseTur
 combat.self.turn.end | when self turn ends | playersWhoseTurn
 combat.ally.turn.end | when ally turn ends | playersWhoseTurn
 combat.enemy.turn.end | when any non-team entity turn ends | playersWhoseTurn
-combat.party.win | party receives this if they win | none
-combat.party.lose | party receives this if they lose | none
+combat.party.win | party receives this if they win | losingParty
+combat.party.lose | party receives this if they lose | winningParty
 
 These events may be implemented in the future (or may already be, depending how out of date this documentation is):
 
