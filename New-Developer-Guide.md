@@ -35,7 +35,7 @@ Some API functions require you pass an _identifier_ and not just a name. These f
 ###Examples
 ####Change the class for all players
 ```js
-for(var i=0; i<inst().playerManager.players.length; i++) inst().playerManager.players[i].changeClass('Cleric')
+for(var i=0; i<inst().playerManager.players.length; i++) inst().playerManager.players[i].changeProfession('Cleric')
 ```
 
 ####Change a player's info
