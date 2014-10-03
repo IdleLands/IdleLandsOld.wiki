@@ -16,6 +16,10 @@ Personalities
 =============
 [Personalities](https://github.com/seiyria/IdleLands/wiki/Personalities) are the current driving force that lets players control with a slight bit of granularity how their character is going to act. There are a plethora of personalities to choose from, but take care to read through the pre-requisites - not all personalities are free.
 
+Gender
+======
+You can set your player gender. It affects what pronouns are used in events. Check [here](https://github.com/seiyria/IdleLands/wiki/Gender) for more information.
+
 FAQ
 ===
 **Q**: How do I select a class?
