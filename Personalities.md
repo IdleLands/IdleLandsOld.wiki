@@ -7,7 +7,7 @@ Personality | Requirements | Details
 Brave | Flee from combat once | You never flee from combat, you lose 10% more XP if you lose in combat, you get +5% STR
 Clingy | Join 500 parties | You never leave parties
 Conservative | Use combat skills 150 times | You focus more on physical attacks
-ConsolationPrize | Die 50 times | You lose 10% max HP, but have a 10% chance to revive in combat at full health
+ConsolationPrize | Die 50 times | You lose 20% max HP, but have a 5% chance to revive in combat at full health
 Devoted | Change classes 10 times | You never change classes
 Drunk | Level >= 18 | STR +10%, CON +5%, AGI +5%, INT -10%, WIS -10%, you never flee from combat, movements are more random (40% chance of continuing moving in direction chosen previously vs 80%(default)), you have bigger chance to hit the wall.
 Evil | No precondition | Evil aligned
