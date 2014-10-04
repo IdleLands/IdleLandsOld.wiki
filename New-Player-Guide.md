@@ -37,3 +37,7 @@ FAQ
 **Q**: I'm not making any progress! Am I doomed?
 
 **A**: **Absolutely not**. I run simulations for this game all the time, and players always, always make positive progress, no matter how long it takes. Hang in there!
+
+**Q**: What's this perceived value and real value mumbo jumbo?
+
+**A**: Perceived value is the value of an item from the standpoint of your class (Mages prefer items with INT, Fighters prefer items with STR). The real value is an unbiased calculation of the score, and it is what determines if you can equip an item.
