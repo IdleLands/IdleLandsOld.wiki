@@ -37,6 +37,10 @@ Some API functions require you pass an _identifier_ and not just a name. These f
 ```js
 for(var i=0; i<inst().playerManager.players.length; i++) inst().playerManager.players[i].changeProfession('Cleric')
 ```
+####Add a personality to all players
+```js
+for(var i=0; i<inst().playerManager.players.length; i++) inst().playerManager.players[i].addPersonality('Evil')
+```
 
 ####Change a player's info
 ```js
