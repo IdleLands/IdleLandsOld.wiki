@@ -28,4 +28,5 @@ Stingy | Equip 100 items | You never equip new items
 Support | Use 100 over-time spells | You only choose support classes
 Tank | Receive 200000 damage | You only choose tank classes
 Teleshy | Take 5 teleports | Teleports scare you, so no more of those
+TreasureHunter | Sell 1000 items | +0.2 itemFindRangeMultiplier, -20% XP, you gain and lose 20% less XP and gold
 Wheelchair | Walk down stairs 5 times | You will no longer go up stairs, and are hesitant to go down stairs
