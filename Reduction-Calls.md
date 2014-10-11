@@ -32,6 +32,7 @@ partyScore | self, basePartyScore
 damageTaken | self, attacker, damage, skillType, skillUsed, statType
 cantAct | self, baseCantAct
 cantActMessages | self, baseCantActMessages
+luckBonus | self, baseLuckBonus
 fleePercent | self, baseFleePercent
 partyLeavePercent | self, basePartyLeavePercent
 classChangePercent | self, potentialClass, baseClassChangePercent
