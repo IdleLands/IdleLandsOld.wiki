@@ -4,7 +4,7 @@ _If you haven't yet joined an IRC channel for the game, check [this page](https:
 
 The first thing every new player should do is register a character. That's pretty simple, just do `/msg IdleMaster !idle-register YourCharacterName`.
 
-Idle Lands, while not very complex (since you just idle), does have some other facets that players should know about. Most namely, right now, the fact that you can add **personalities** and **player strings**. You can also set your **gender**.
+Idle Lands, while not very complex (since you just idle), does have some other facets that players should know about. Most namely, right now, the fact that you can add **personalities** and **player strings**. You can also set your **gender**, and manage a small **inventory** of items.
 
 If you're interested in knowing specifically what each stat does, check out [this page](https://github.com/seiyria/IdleLands/wiki/Stats).
 
@@ -21,6 +21,10 @@ Personalities
 Gender
 ------
 You can set your player gender. It affects what pronouns are used in events. Check [here](https://github.com/seiyria/IdleLands/wiki/Gender) for more information.
+
+Inventory
+---------
+If you find an item you want to hold on to (say it has a good luck score), and you don't want to worry about it being affected by a switcheroo, you'll want to add it to your [inventory](https://github.com/seiyria/IdleLands/wiki/Inventory-Management).
 
 FAQ
 ===
