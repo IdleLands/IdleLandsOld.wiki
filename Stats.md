@@ -10,6 +10,7 @@ Note: all stats are used when calculating your chance to beat the targets dodge 
 * INT (Intelligence) - this directly affects your max mp, and is typically used for your magical damage rolls
 * Luck - luck affects many things, such as:
   * chance to be missed instead of doing a deflect
-  * event probability boost (more luck = more events
+  * event probability boost (more luck = more events)
+  * better items
   * critical hit chance
   * chance for skills to be modified (instead of casting `fireball`, you might get `glacial fireball` instead)
