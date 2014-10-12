@@ -17,6 +17,6 @@ db.players.update({}, {$set:{
     registrationDate: new Date()
 }}, {multi: true});
 
-db.analytics.remove()
-db.playerEvents.remove()
+db.analytics.remove({})
+db.playerEvents.remove({})
 ```
