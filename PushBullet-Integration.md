@@ -1,0 +1,1 @@
+Want to use [PushBullet](https://www.pushbullet.com/)? Cool, that's easy to do. First, get an API key from [here](https://www.pushbullet.com/account), then run `!idle-pushbullet add <apikey>`. If you want to get rid of your API key, you can do so with `!idle-pushbullet remove`.
