@@ -40,6 +40,10 @@ FAQ
 
 **A**: Relax. It's an idling game, something will happen to you eventually. Just give it some time! Low luck means a low chance to have an event.
 
+**Q**: Okay, so if events don't happen, I'm not doing anything?
+
+**A**: That is absolutely not the case. You have one action every 10 seconds, during which you take a step (and get that sweet, sweet xp), and try to do an event. If at first you don't succeed, try again in 10 seconds!
+
 **Q**: I'm not making any progress! Am I doomed?
 
 **A**: **Absolutely not**. I run simulations for this game all the time, and players always, always make positive progress, no matter how long it takes. Hang in there!
