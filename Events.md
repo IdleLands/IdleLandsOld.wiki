@@ -25,6 +25,10 @@ explore.walk.swamp | Triggered while walking on swamp | self
 explore.walk.grass | Triggered while walking on grass | self
 explore.walk.path | Triggered while walking on path | self
 explore.walk.forest | Triggered while walking on forest | self
+explore.walk.sand | Triggered while walking on sand | self
+explore.walk.dirt | Triggered while walking on dirt | self
+explore.walk.wood | Triggered while walking on wood | self
+explore.walk.gravel | Triggered while walking on gravel | self
 player.trainer.ignore | Triggered when ignoring at trainer | trainerClass
 player.trainer.speak | Triggered when speaking to a class trainer | trainerClass
 player.trainer.isAlready | Triggered when stopping at a trainer with a class you already are | trainerClass
