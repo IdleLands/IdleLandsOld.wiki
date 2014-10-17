@@ -48,6 +48,10 @@ FAQ
 
 **A**: Perceived value is the value of an item from the standpoint of your class (Mages prefer items with INT, Fighters prefer items with STR). The real value is an unbiased calculation of the score, and it is what determines if you can equip an item.
 
+**Q**: I just got an achievement worth +1 xp, that sounds like total garbage, what gives?
+
+**A**: Well, actually, that means you get +1 xp _every time you get XP_ (which includes every step you take). Doesn't seem so bad now, huh?
+
 **Q**: The bot isn't responding to my commands, what's up with that?
 
 **A**: The bot might be under a lot of stress. Wait until it's calmed down (ie, no combat!) and if you haven't gotten a message by then, let @seiyria or someone else know.
