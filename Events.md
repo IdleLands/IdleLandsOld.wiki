@@ -11,6 +11,7 @@ player.gold.lose | when losing gold | self, goldLost
 player.party.join | when joining a party | player, partyJoined
 player.party.leave | when leaving a party | player, partyLeft
 player.level.up | On level up | self
+player.sellItem | Triggered when findItem happens and player sells the item | player, item, value
 explore.hit.wall | Any time a wall is walked into | self
 explore.transfer.fall | Triggered by a map event (when a player "falls" down) | self
 explore.transfer.teleport | Triggered by a map event (when a player enters a teleporter) | self
@@ -36,7 +37,6 @@ event.forsakeGold | Triggered when forsakeGold event happens | player, {gold, go
 event.blessItem | Triggered when blessItem event happens | player, item, itemBoost
 event.forsakeItem | Triggered when forsakeItem event happens | player, item, itemBoost
 event.findItem | Triggered when findItem happens and player keeps the item | player, item
-event.sellItem | Triggered when findItem happens and player sells the item | player, item, value
 event.enchant | Triggered when enchant event happens | player, item, enchantLevel
 event.flipStat | Triggered when flipStat event happens | player, item, stat
 
