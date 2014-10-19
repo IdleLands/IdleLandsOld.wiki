@@ -13,6 +13,7 @@ hit | self, baseHitValue
 beatHit | self, baseBeatHitValue
 damage | self, baseDamageValue
 minDamage | self, baseMinDamageValue
+damageReduction | self, baseDamageReduction
 damageMultiplier | self, baseDamageMultiplier
 criticalChance | self, baseCriticalChance
 physicalAttackChance | self, basePhysicalAttackChance
