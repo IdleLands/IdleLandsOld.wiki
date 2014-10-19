@@ -37,6 +37,8 @@ fleePercent | self, baseFleePercent
 partyLeavePercent | self, basePartyLeavePercent
 classChangePercent | self, potentialClass, baseClassChangePercent
 alignment | self, baseAlignmentScore
+physicalAttackTargets | self, allEnemies, allCombatMembers
+magicalAttackTargets | self, allEnemies, allCombatMembers
 
 ## Stats
 Each of the following stats has both a reduction call, and a reductionPercent (both accepting the arguments `self, stat` or `self, statPercent` respectively) call:
