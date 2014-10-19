@@ -10,6 +10,7 @@ Conservative | Use combat skills 150 times | You focus more on physical attacks
 ConsolationPrize | Die 50 times | You lose 20% max HP, but have a 5% chance to revive in combat at full health
 Devoted | Change classes 10 times | You never change classes
 DPS | Deal 500000 damage | You only pick DPS classes
+DPSSlayer | Kill 10 DPS-types | You are more likely to target DPS-type characters in combat
 Drunk | Level >= 18 | STR +10%, CON +5%, AGI +5%, INT -10%, WIS -10%, you never flee from combat, movements are more random (40% chance of continuing moving in direction chosen previously vs 80%(default)), you have bigger chance to hit the wall.
 Evil | No precondition | Evil aligned
 Explorer | Walk 100000 steps | All stats -10%, +5 XP on every `explorer` action, +50% to go up / down stairs
@@ -19,6 +20,7 @@ Impartial | Leave 250 parties | You are more likely to leave parties
 LeeroyJenkins | Enter 250 battles | INT/WIS -20%, STR/AGI +20%
 Magical | Equip 50 items | +5% INT/WIS, -5% STR/DEX, prioritize magical items, and you will not change to a non-magical class
 Medic | Heal 50000 health | You will not change to a non-medic class
+Medic | Kill 10 Medic-types | You are more likely to target Medic-type characters in combat
 Overkiller | Deal 5000 damage in one hit | Not yet implemented
 Pacifist | Flee from combat once | You always flee combat, you get +5% XP for all XP gain
 Physical | Equip 50 items | +5% STR/DEX, -5% INT/WIS, prioritize physical items, and you will not change to a non-physical class
@@ -26,7 +28,9 @@ ScaredOfTheDark | Walk up stairs 5 times | You will no longer go down stairs, mo
 Seeker | Gain XP 100000 times | You gain and lose 15% more XP, and you also gain/lose 15% less gold
 Stingy | Equip 100 items | You never equip new items
 Support | Use 100 over-time spells | You only choose support classes
+SupportSlayer | Kill 10 Support-types | You are more likely to target Support-type characters in combat
 Tank | Receive 200000 damage | You only choose tank classes
+TankSlayer | Kill 10 Tank-types | You are more likely to target Tank-type characters in combat
 Teleshy | Take 50 teleports | Teleports scare you, so no more of those
 TreasureHunter | Sell 1000 items | +0.2 itemFindRangeMultiplier, -20% XP, you gain and lose 20% less XP and gold
 Wheelchair | Walk down stairs 5 times | You will no longer go up stairs, and are hesitant to go down stairs
