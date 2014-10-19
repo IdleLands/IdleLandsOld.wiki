@@ -20,7 +20,7 @@ Impartial | Leave 250 parties | You are more likely to leave parties
 LeeroyJenkins | Enter 250 battles | INT/WIS -20%, STR/AGI +20%
 Magical | Equip 50 items | +5% INT/WIS, -5% STR/DEX, prioritize magical items, and you will not change to a non-magical class
 Medic | Heal 50000 health | You will not change to a non-medic class
-Medic | Kill 10 Medic-types | You are more likely to target Medic-type characters in combat
+MedicSlayer | Kill 10 Medic-types | You are more likely to target Medic-type characters in combat
 Overkiller | Deal 5000 damage in one hit | Not yet implemented
 Pacifist | Flee from combat once | You always flee combat, you get +5% XP for all XP gain
 Physical | Equip 50 items | +5% STR/DEX, -5% INT/WIS, prioritize physical items, and you will not change to a non-physical class
