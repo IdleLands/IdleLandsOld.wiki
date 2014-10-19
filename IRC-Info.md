@@ -5,7 +5,6 @@ Currently the bot is running on these servers:
 * irc.freenode.net
 * irc.esper.net
 * irc.snoonet.org
-* irc.techmansworld.com
 
 Channels
 ========
