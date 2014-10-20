@@ -6,3 +6,10 @@ Here are some sample commands:
 /msg IdleMaster !idle-string add kill Neener neener, yer dead!
 /msg IdleMaster !idle-string add death Alas, I am slain!
 ```
+
+You can also set a special message for when you cast a spell, by using the class name of that spell followed by your message. For example, if you wanted to say "BUUUUUUUUUUUUUURN EVIL TROGLODYTE" any time you cast "triple fire," you would do this:
+```
+/msg IdleMaster !idle-string add TripleFire BUUUUUUUUUUUUUURN EVIL TROGLODYTE
+```
+
+You can look up the class names of the respective spells [here](https://github.com/seiyria/IdleLands/tree/master/src/character/spells).
