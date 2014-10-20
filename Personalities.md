@@ -29,6 +29,7 @@ Seeker | Gain XP 100000 times | You gain and lose 15% more XP, and you also gain
 Stingy | Equip 100 items | You never equip new items
 Support | Use 100 over-time spells | You only choose support classes
 SupportSlayer | Kill 10 Support-types | You are more likely to target Support-type characters in combat
+Survivalist | Experience 25 cataclysms | You gain 10% less XP, but you are more likely to flee combat if you are <10% HP
 Tank | Receive 200000 damage | You only choose tank classes
 TankSlayer | Kill 10 Tank-types | You are more likely to target Tank-type characters in combat
 Teleshy | Take 50 teleports | Teleports scare you, so no more of those
