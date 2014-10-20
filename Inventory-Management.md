@@ -10,4 +10,4 @@ To equip an item from your inventory, the command is `!idle-inventory swap <item
 
 Selling
 -------
-To sell from your inventory, the command is `!idle-inventory remove <itemslot>`, where `itemslot` is the numerical slot of your item (which can be found on the web view). This will sell the item for its market value.
+To sell from your inventory, the command is `!idle-inventory sell <itemslot>`, where `itemslot` is the numerical slot of your item (which can be found on the web view). This will sell the item for its market value.
