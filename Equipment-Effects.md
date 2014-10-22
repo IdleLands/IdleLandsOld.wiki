@@ -12,6 +12,6 @@ glowing | Dodge, overcome dodge, hit, overcome hit, damage, minimum damage +5% p
 offense | Minimum damage, maximum damage, hit chance, overcome dodge chance + 10% per point of offense
 power | +10% maximum damage
 prone | Chance to stun a foe for a turn
-sacred | This item cannot be affected by `blessItem`, `flipStat`, or `forsakeItem` events.
+sacred | This item cannot be affected by `blessItem`, `flipStat`, or `forsakeItem` events
 silver | +10% minimum damage
 vorpal | +50% minimum / maximum damage
