@@ -7,7 +7,7 @@ crit | Critical chance +100*(crit modifiers present)
 dance | Dodging chance is doubled
 deadeye | Chance to overcome dodge is doubled
 defense | Dodge and hit avoid chance +10% per point of defense
-forsaken | Any `blessItem`, `flipStat`, or `forsakeItem` events will hit this item only; multiple `forsaken` items will lead to one being chosen randomly
+forsaken | Any `blessItem`, `flipStat`, or `forsakeItem` events will hit this item only
 glowing | Dodge, overcome dodge, hit, overcome hit, damage, minimum damage +5% per point of glowing
 offense | Minimum damage, maximum damage, hit chance, overcome dodge chance + 10% per point of offense
 power | +10% maximum damage
@@ -15,3 +15,8 @@ prone | Chance to stun a foe for a turn
 sacred | This item cannot be affected by `blessItem`, `flipStat`, or `forsakeItem` events
 silver | +10% minimum damage
 vorpal | +50% minimum / maximum damage
+
+Special notes
+-------------
+* If you have multiple `forsaken` items, one will be chosen at random.
+* If an item is both `sacred` and `forsaken`, `forsaken` will always apply first.
