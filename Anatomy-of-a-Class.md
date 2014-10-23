@@ -1,4 +1,4 @@
-A Class is a profession that is held by a character, and they can exhibit [any number of traits](https://github.com/seiyria/IdleLands/wiki/Reduction-Calls). Below will be a fleshed out, explicit example of a (**fictional**) class:
+A Class is a profession that is held by a character, and they can exhibit [any number of traits](https://github.com/IdleLands/IdleLands/wiki/Reduction-Calls). Below will be a fleshed out, explicit example of a (**fictional**) class:
 
 ```coffee
 
