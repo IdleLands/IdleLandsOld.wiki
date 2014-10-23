@@ -12,7 +12,7 @@ Here are the prerequisites:
 Then do:
 
 ```
-git clone https://github.com/seiyria/IdleLands.git
+git clone https://github.com/IdleLands/IdleLands.git
 npm install
 npm start
 ```
@@ -20,7 +20,7 @@ npm start
 If you're interested in having the front end available (perhaps for debugging maps, movement, or the like), then you will want to install [kurea.web](https://github.com/kellyirc/kurea.web). Then you can watch your characters move around on the map more easily.
 
 ##Important
-While writing code, make sure it passes `coffeelint` -- the easy shortcut for this is `grunt dev`. **Additionally, check out [CONTRIBUTING.md](https://github.com/seiyria/IdleLands/blob/master/CONTRIBUTING.md) - it has guidelines for contributions and you should read it.**
+While writing code, make sure it passes `coffeelint` -- the easy shortcut for this is `grunt dev`. **Additionally, check out [CONTRIBUTING.md](https://github.com/IdleLands/IdleLands/blob/master/CONTRIBUTING.md) - it has guidelines for contributions and you should read it.**
 
 ##Debugging
 
@@ -68,19 +68,19 @@ api().game.doEvent('Danret', 'blessItem')
 api().game.teleport.massLocation('mage')
 ```
 
-For a full list of functions you can call from the terminal, [please check the API](https://github.com/seiyria/IdleLands/blob/master/src/system/API.coffee).
+For a full list of functions you can call from the terminal, [please check the API](https://github.com/IdleLands/IdleLands/blob/master/src/system/API.coffee).
 
 **Please leave your game run for an hour or so in the console when you add a new class, spell, or otherwise, so the game can test it in numerous situations. You don't have to watch it, just make sure it doesn't crash.**
 
 ##Adding Achievements, Spells, Personalities, or Classes
-There should be a sufficient amount of examples that display mostly any existing situation in the code, but for reference, [here are all of the reduction calls in the game](https://github.com/seiyria/IdleLands/wiki/Reduction-Calls#reductions). When in doubt, check out how an existing spell works!
+There should be a sufficient amount of examples that display mostly any existing situation in the code, but for reference, [here are all of the reduction calls in the game](https://github.com/IdleLands/IdleLands/wiki/Reduction-Calls#reductions). When in doubt, check out how an existing spell works!
 
 Content Development
 ===================
-When creating events, take care to use variables to reference players and items. You can see a full list of event variables [here](https://github.com/seiyria/IdleLands/wiki/Event-Variable-Replacement)!
+When creating events, take care to use variables to reference players and items. You can see a full list of event variables [here](https://github.com/IdleLands/IdleLands/wiki/Event-Variable-Replacement)!
 
 If you would like to examine the maps, they are created with [Tiled](http://www.mapeditor.org/).
 
-When creating items, note that there are a lot of variables you can use. You can use any of the [equipment effects](https://github.com/seiyria/IdleLands/wiki/Equipment-Effects) (and set them to any number, regardless of whether they're a boolean or not), or any of the stats listed [here](https://github.com/seiyria/IdleLands/wiki/Reduction-Calls#stats).
+When creating items, note that there are a lot of variables you can use. You can use any of the [equipment effects](https://github.com/IdleLands/IdleLands/wiki/Equipment-Effects) (and set them to any number, regardless of whether they're a boolean or not), or any of the stats listed [here](https://github.com/IdleLands/IdleLands/wiki/Reduction-Calls#stats).
 
 If you want to create monsters, you can do a lot of similar things to them as you would items, except you can also assign monsters a class.
