@@ -21,8 +21,8 @@ Handling Guild Invites
 ----------------------
 If you're a player who's been invited to join a guild, you can either accept or deny the invitation.
 ```
-/msg IdleMaster !idle-guild invite accept The Guilds Name
-/msg IdleMaster !idle-guild invite deny The Guilds Name
+/msg IdleMaster !idle-guild manage-invite accept The Guilds Name
+/msg IdleMaster !idle-guild manage-invite deny The Guilds Name
 ```
 
 Leaving a Guild
