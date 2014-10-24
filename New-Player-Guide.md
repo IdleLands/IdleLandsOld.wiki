@@ -6,6 +6,8 @@ The first thing every new player should do is register a character. That's prett
 
 Idle Lands, while not very complex (since you just idle), does have some other facets that players should know about. Most namely, right now, the fact that you can add **personalities** and **player strings**. You can also set your **gender**, and manage a small **inventory** of items. We also have support for [**PushBullet**](https://github.com/IdleLands/IdleLands/wiki/PushBullet-Integration).
 
+Later on, when you have more gold, you can also create a [guild](https://github.com/IdleLands/IdleLands/wiki/Guilds)!
+
 If you're interested in knowing specifically what each stat does, check out [this page](https://github.com/IdleLands/IdleLands/wiki/Stats).
 
 Additionally, the community would appreciate if you give your feedback on [these issues](https://github.com/IdleLands/IdleLands/labels/needs%20discussion) - they need some discussion so we can figure out the best way to implement them. If you have a feature suggestion, feel free to add it to the tracker!
