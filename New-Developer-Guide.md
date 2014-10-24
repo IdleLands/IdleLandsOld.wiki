@@ -30,7 +30,7 @@ While running LocalTest.coffee, you may press [ENTER] to enter an interactive se
 Currently the game speed is set to 1ms, meaning it runs approximately 10000 times faster than the actual game in IRC. If you want to slow this down a bit (maybe to observe movement patterns, or just to slow it down a bit), modify the LocalTest file, near the top, DELAY_INTERVAL, and set that to the time interval you'd like to have. **Please do not commit changes to this file unless you're changing something else**.
 
 ###Identifier vs. Name
-Some API functions require you pass an _identifier_ and not just a name. These functions are often ones that require the identifier to do some name-independent tasks (registration, login/logout, etc). For all console players, the identifier is `local-server/CharacterName`, ie, `local-server/Jeut`. When in doubt as to what a function accepts, check the signature in the [API](https://github.com/seiyria/IdleLands/blob/master/src/system/API.coffee).
+Some API functions require you pass an _identifier_ and not just a name. These functions are often ones that require the identifier to do some name-independent tasks (registration, login/logout, etc). For all console players, the identifier is `local-server/CharacterName`, ie, `local-server/Jeut`. When in doubt as to what a function accepts, check the signature in the [API](https://github.com/IdleLands/IdleLands/blob/master/src/system/API.coffee).
 
 ###Examples
 ####Change the class for all players
@@ -52,20 +52,29 @@ For more player-related things, check the [Player class](https://github.com/seiy
 
 ####Force a battle to start
 ```js
-api().game.doGlobalEvent('battle')     // PvP battle
-api().game.doEvent('Danret', 'battle') // monster battle
+gm().event.global('battle')     // PvP battle
+gm().event.single('Danret', 'battle') // monster battle
 > A battle is raging...
 ```
 
 ####Cause any event to happen
 ```js
-api().game.doEvent('Danret', 'enchant')
-api().game.doEvent('Danret', 'blessItem')
+gm().event.single('Danret', 'enchant')
+gm().event.single('Danret', 'blessItem')
 ```
 
 ####Teleport all players to the Mage trainer
 ```js
-api().game.teleport.massLocation('mage')
+gm().teleport.location.mass('mage')
+```
+
+####All Shortcuts
+```js
+api()       //returns the raw API object
+inst()      //returns the game instance
+player()    //returns the API.player object
+gm()        //returns the API.gm object
+game()      //returns the API.game object
 ```
 
 For a full list of functions you can call from the terminal, [please check the API](https://github.com/IdleLands/IdleLands/blob/master/src/system/API.coffee).
