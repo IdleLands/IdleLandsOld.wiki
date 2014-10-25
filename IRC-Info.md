@@ -10,6 +10,10 @@ Channels
 ========
 In all existing servers, the game is in `#idlebot` and the offtopic / dev chat is in `##idlebot`.
 
+Secure Actions
+=============
+Since you don't register with a password in IRC, you can optionally set one. See more information [here](https://github.com/IdleLands/IdleLands/wiki/Secure-Actions).
+
 Want Your Own?
 ==============
 Feel free to ping me via email or IRC, and we can set something up. 
