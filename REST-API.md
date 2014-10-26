@@ -8,11 +8,11 @@ There are also some API limits:
 
 These limits only apply to each individual user of the client, not the client as a whole, so you can definitely have concurrent users for your client.
 
-Below there is a listing of all API routes.
-
+API Routes
+----------
 Verb | Route | Action | Request Data | Return Data
 ---- | ----- | ------ | ------------ | -----------
-PUT  | /player/auth | Register | {name, identifier, password} | {player, token}
+PUT  | /player/auth | Register | {identifier, name, password} | {player, token}
 PATCH| /player/auth | Change Password | {identifier, password, token} | {}
 POST | /player/auth | Login | {identifier, password} | {player, token}
 DEL  | /player/auth | Logout | {identifier, token} | {}
@@ -29,7 +29,12 @@ PUT  | /player/manage/string | Set personal string | {identifier, type, msg, tok
 DEL  | /player/manage/string | Remove personal string | {identifier, type, token} | {}
 
 API Notes
+---------
 * **Every** API call will return an object that contains at least `message` and `isSuccess`. They are omitted for the sake of brevity. 
 * You do not have to log in after registering.
 * Any time you are sent a `player` object, that is the cue that you should update your client.
 * The game recognizes genders "male" and "female" - all other genders are treated as "other."
+
+Sample Player Object
+--------------------
+If you would like to see a sample player object, check [this hastebin](http://hastebin.com/ibuquxekuy.dos).
