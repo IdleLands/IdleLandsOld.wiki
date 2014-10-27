@@ -10,23 +10,23 @@ These limits only apply to each individual user of the client, not the client as
 
 API Routes
 ----------
-Verb | Route | Action | Request Data | Return Data
----- | ----- | ------ | ------------ | -----------
-PUT  | /player/auth | Register | {identifier, name, password} | {player, token}
-PATCH| /player/auth | Change Password | {identifier, password, token} | {}
-POST | /player/auth | Login | {identifier, password} | {player, token}
-DEL  | /player/auth | Logout | {identifier, token} | {}
-POST | /player/action/turn | Take Turn | {identifier, token} | {player}
-PUT  | /player/manage/gender | Change Gender | {identifier, gender, token} | {}
-PUT  | /player/manage/inventory | Add To Inventory | {identifier, itemSlot, token} | {}
-DEL  | /player/manage/inventory | Sell From Inventory | {identifier, invSlot, token} | {}
-PATCH| /player/manage/inventory | Swap With Inventory | {identifier, invSlot, token} | {}
-PUT  | /player/manage/personality | Add Personality | {identifier, newPers, token} | {}
-DEL  | /player/manage/personality | Remove Personality | {identifier, oldPers, token} | {}
-PUT  | /player/manage/pushbullet | Add Pushbullet API Key | {identifier, apiKey, token} | {}
-DEL  | /player/manage/pushbullet | Remove Pushbullet API Key | {identifier, token} | {}
-PUT  | /player/manage/string | Set personal string | {identifier, type, msg, token} | {}
-DEL  | /player/manage/string | Remove personal string | {identifier, type, token} | {}
+Verb | Route | Request Data | Return Data
+---- | ----- | ------------ | -----------
+PUT  | /player/auth/register | {identifier, name, password} | {player, token}
+PATCH| /player/auth/password | {identifier, password, token} | {}
+POST | /player/auth/login | {identifier, password} | {player, token}
+POST | /player/auth/logout | {identifier, token} | {}
+POST | /player/action/turn | {identifier, token} | {player}
+PUT  | /player/manage/gender | {identifier, gender, token} | {}
+PUT  | /player/manage/inventory/add | {identifier, itemSlot, token} | {}
+POST | /player/manage/inventory/sell | {identifier, invSlot, token} | {}
+PATCH| /player/manage/inventory/swap | {identifier, invSlot, token} | {}
+PUT  | /player/manage/personality/add | {identifier, newPers, token} | {}
+POST | /player/manage/personality/remove | {identifier, oldPers, token} | {}
+PUT  | /player/manage/pushbullet/set | {identifier, apiKey, token} | {}
+POST | /player/manage/pushbullet/remove | {identifier, token} | {}
+PUT  | /player/manage/string/set | {identifier, type, msg, token} | {}
+POST | /player/manage/string/remove | {identifier, type, token} | {}
 
 API Notes
 ---------
