@@ -34,6 +34,7 @@ API Notes
 * You do not have to log in after registering.
 * Any time you are sent a `player` object, that is the cue that you should update your client.
 * The game recognizes genders "male" and "female" - all other genders are treated as "other."
+* Error codes can be found [here](https://github.com/IdleLands/IdleLands/wiki/REST-Error-Codes)
 
 Sample Player Object
 --------------------
