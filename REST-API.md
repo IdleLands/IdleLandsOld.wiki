@@ -30,7 +30,7 @@ POST | /player/manage/string/remove | {identifier, type, token} | {}
 
 API Notes
 ---------
-* **Every** API call will return an object that contains at least `message` and `isSuccess`. They are omitted for the sake of brevity. 
+* **Every** API call will return an object that contains at least `code`, `message` and `isSuccess`. They are omitted for the sake of brevity. 
 * You do not have to log in after registering.
 * Any time you are sent a `player` object, that is the cue that you should update your client.
 * The game recognizes genders "male" and "female" - all other genders are treated as "other."
