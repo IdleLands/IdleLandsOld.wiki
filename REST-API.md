@@ -4,6 +4,7 @@ Please note, the game does include a "heartbeat" mechanism, and if you do not se
 
 There are also some API limits:
 * You cannot have more than one turn in a 10-second span
+* You cannot request more than one map in a 10-second span
 * You cannot create more than one character every 24 hours
 
 These limits only apply to each individual user of the client, not the client as a whole, so you can definitely have concurrent users for your client.
