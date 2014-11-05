@@ -10,6 +10,7 @@ Personalities can be added in IRC via `/msg IdleMaster !idle-personality add <Pe
 Personality | Requirements | Details
 ----------- | ------------ | -------
 Brave | Flee from combat once | You never flee from combat, you lose 10% more XP if you lose in combat, you get +5% STR
+Chaotic | Play for 1 week | More evil aligned
 Clingy | Join 500 parties | You never leave parties, and you are more likely to form parties
 Conservative | Use combat skills 150 times | You focus more on physical attacks
 ConsolationPrize | Die 50 times | You lose 20% max HP, but have a 5% chance to revive in combat at full health
@@ -22,7 +23,9 @@ Evil | No precondition | Evil aligned
 Explorer | Walk 100000 steps | All stats -10%, +5 XP on every `explorer` action, +50% to go up / down stairs
 Good | No precondition | Good aligned
 Greedy | Gain gold 10000 times | You gain and lose 15% more gold in events, and you also gain/lose 15% less XP
+Hasty | Play for 2 hours | +2 haste, -2 offense/defense
 Impartial | Leave 250 parties | You are more likely to leave parties
+Lawful | Play for 1 week | More good aligned
 LeeroyJenkins | Enter 250 battles | INT/WIS -20%, STR/AGI +20%
 Magical | Equip 50 items | +5% INT/WIS, -5% STR/DEX, prioritize magical items, and you will not change to a non-magical class
 Medic | Heal 50000 health | You will not change to a non-medic class
