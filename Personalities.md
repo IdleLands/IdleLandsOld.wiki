@@ -13,7 +13,8 @@ Brave | Flee from combat once | You never flee from combat, you lose 10% more XP
 Clingy | Join 500 parties | You never leave parties
 Conservative | Use combat skills 150 times | You focus more on physical attacks
 ConsolationPrize | Die 50 times | You lose 20% max HP, but have a 5% chance to revive in combat at full health
-Devoted | Change classes 10 times | You never change classes
+Devoted | Change classes 10 times | You never change classes, +5% STR/DEX/AGI/CON/WIS/INT
+Dove | Enter 10 battles | You are less likely to get into combat with monsters
 DPS | Deal 500000 damage | You only pick DPS classes
 DPSSlayer | Kill 10 DPS-types | You are more likely to target DPS-type characters in combat
 Drunk | Level >= 18 | STR +10%, CON +5%, AGI +5%, INT -10%, WIS -10%, you never flee from combat, movements are more random (40% chance of continuing moving in direction chosen previously vs 80%(default)), you have bigger chance to hit the wall.
@@ -39,4 +40,5 @@ Tank | Receive 200000 damage | You only choose tank classes
 TankSlayer | Kill 10 Tank-types | You are more likely to target Tank-type characters in combat
 Teleshy | Take 50 teleports | Teleports scare you, so no more of those
 TreasureHunter | Sell 1000 items | +0.05 itemFindRangeMultiplier per character level, you gain and lose 25% less XP and gold
+Warmonger | Enter 10 battles | You are more likely to get into combat with monsters
 Wheelchair | Walk down stairs 5 times | You will no longer go up stairs, and are hesitant to go down stairs
