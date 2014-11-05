@@ -7,6 +7,8 @@ Priority points can be distributed to make your character prioritize certain sta
 * wis
 * int
 
+You start with 1 point in each stat, and to re-distribute, you must first remove points from one stat to add them to another.
+
 Luck is *not* included, because everyone would always prioritize luck. 
 
 IRC
