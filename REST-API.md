@@ -21,9 +21,9 @@ POST | /player/auth/login | {identifier, password} | {player, token}
 POST | /player/auth/logout | {identifier, token} | {}
 POST | /player/action/turn | {identifier, token} | {player}
 PUT  | /player/manage/gender | {identifier, gender, token} | {}
-PUT  | /player/manage/inventory/add | {identifier, itemSlot, token} | {}
-POST | /player/manage/inventory/sell | {identifier, invSlot, token} | {}
-PATCH| /player/manage/inventory/swap | {identifier, invSlot, token} | {}
+PUT  | /player/manage/inventory/add | {identifier, itemSlot, token} | {player}
+POST | /player/manage/inventory/sell | {identifier, invSlot, token} | {player}
+PATCH| /player/manage/inventory/swap | {identifier, invSlot, token} | {player}
 PUT  | /player/manage/personality/add | {identifier, newPers, token} | {}
 POST | /player/manage/personality/remove | {identifier, oldPers, token} | {}
 PUT  | /player/manage/priority/add | {identifier, stat, points, token} | {}
