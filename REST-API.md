@@ -26,6 +26,8 @@ POST | /player/manage/inventory/sell | {identifier, invSlot, token} | {}
 PATCH| /player/manage/inventory/swap | {identifier, invSlot, token} | {}
 PUT  | /player/manage/personality/add | {identifier, newPers, token} | {}
 POST | /player/manage/personality/remove | {identifier, oldPers, token} | {}
+PUT  | /player/manage/priority/add | {identifier, stat, points, token} | {}
+POST | /player/manage/priority/remove | {identifier, stat, points, token} | {}
 PUT  | /player/manage/pushbullet/set | {identifier, apiKey, token} | {}
 POST | /player/manage/pushbullet/remove | {identifier, token} | {}
 PUT  | /player/manage/string/set | {identifier, type, msg, token} | {}
