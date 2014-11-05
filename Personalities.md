@@ -10,7 +10,7 @@ Personalities can be added in IRC via `/msg IdleMaster !idle-personality add <Pe
 Personality | Requirements | Details
 ----------- | ------------ | -------
 Brave | Flee from combat once | You never flee from combat, you lose 10% more XP if you lose in combat, you get +5% STR
-Clingy | Join 500 parties | You never leave parties
+Clingy | Join 500 parties | You never leave parties, and you are more likely to form parties
 Conservative | Use combat skills 150 times | You focus more on physical attacks
 ConsolationPrize | Die 50 times | You lose 20% max HP, but have a 5% chance to revive in combat at full health
 Devoted | Change classes 10 times | You never change classes, +5% STR/DEX/AGI/CON/WIS/INT
