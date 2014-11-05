@@ -4,7 +4,7 @@ _If you haven't yet joined an IRC channel for the game, check [this page](https:
 
 The first thing every new player should do is register a character. That's pretty simple, just do `/msg IdleMaster !idle-register YourCharacterName`. **Beware, if your nickname is the same as your character name, you will be getting a lot of nick alerts.**
 
-Idle Lands, while not very complex (since you just idle), does have some other facets that players should know about. Most namely, right now, the fact that you can add **personalities** and **player strings**. You can also set your **gender**, and manage a small **inventory** of items. We also have support for [**PushBullet**](https://github.com/IdleLands/IdleLands/wiki/PushBullet-Integration).
+Idle Lands, while not very complex (since you just idle), does have some other facets that players should know about. Most namely, right now, the fact that you can add **personalities** and **player strings**. You can also set your **gender**, and manage a small **inventory** of items. Additionally, if you would like to change the stats you prioritize, you can distribute [**Priority Points**](https://github.com/IdleLands/IdleLands/wiki/Priority-Points). We also have support for [**PushBullet**](https://github.com/IdleLands/IdleLands/wiki/PushBullet-Integration).
 
 Later on, when you have more gold, you can also create a [guild](https://github.com/IdleLands/IdleLands/wiki/Guilds)!
 
