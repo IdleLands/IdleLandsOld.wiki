@@ -10,6 +10,7 @@ Personalities can be added in IRC via `/msg IdleMaster !idle-personality add <Pe
 Personality | Requirements | Details
 ----------- | ------------ | -------
 Brave | Flee from combat once | You never flee from combat, you lose 10% more XP if you lose in combat, you get +5% STR
+Bully | Attack 75 times | You sometimes target the weakest enemy in combat
 Chaotic | Play for 1 week | More evil aligned
 Clingy | Join 500 parties | You never leave parties, and you are more likely to form parties
 Conservative | Use combat skills 150 times | You focus more on physical attacks
