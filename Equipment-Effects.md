@@ -1,3 +1,5 @@
+Combat Prefixes
+===============
 Some prefixes or items (most often the prefix is the same as the effect it represents) carry with them some special effects that take place in combat:
 
 Effect | Combat
@@ -21,6 +23,15 @@ Special notes
 -------------
 * If you have multiple `forsaken` items, one will be chosen at random.
 * If an item is both `sacred` and `forsaken`, `forsaken` will always apply first.
+
+OOC Prefixes
+============
+There are also some prefixes that don't apply in combat, but still do things.
+
+Name | Effect
+---- | ------
+gold / goldPercent | Calculated like a stat, any time you get gold, you get a bonus (or reduction) depending on your gold value
+xp / xpPercent | Calculated like a stat, any time you get xp, you get a bonus (or reduction) depending on your xp value
 
 Want to add to this list?
 -------------------------
