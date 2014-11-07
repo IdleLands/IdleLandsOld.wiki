@@ -65,3 +65,4 @@ Error Code | Action
 111 | Invalid stat
 112 | Not enough priority points
 113 | Priority shift success
+120 | Battle not found
