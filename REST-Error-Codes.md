@@ -66,3 +66,4 @@ Error Code | Action
 112 | Not enough priority points
 113 | Priority shift success
 120 | Battle not found
+121 | Battle found successfully
