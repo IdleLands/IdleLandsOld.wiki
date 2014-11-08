@@ -20,6 +20,8 @@ npm install
 npm start
 ```
 
+If you're having problems starting the game (no players are joining, etc), make sure you've started MongoDB.
+
 If you're interested in having the front end available (perhaps for debugging maps, movement, or the like), then you will want to install [idle.land](https://github.com/IdleLands/idle.land). Then you can watch your characters move around on the map more easily.
 
 ##Important
