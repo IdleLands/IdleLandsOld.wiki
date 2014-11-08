@@ -5,14 +5,15 @@ Code Development
 ##Setup
 Here are the prerequisites:
 
-* MongoDB, Git, and npm
+* MongoDB, Git, and node.js (npm)
 * coffee-script (npm install -g coffee-script)
 * grunt (npm install -g grunt-cli)
 
-Then do:
+Then open Git Bash and do:
 
 ```
 git clone https://github.com/IdleLands/IdleLands.git
+cd IdleLands
 npm install
 npm start
 ```
