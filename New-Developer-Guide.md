@@ -9,10 +9,12 @@ Here are the prerequisites:
 * coffee-script (npm install -g coffee-script)
 * grunt (npm install -g grunt-cli)
 
+First, fork the repo (click Fork at the top of the screen).
+
 Then open Git Bash and do:
 
 ```
-git clone https://github.com/IdleLands/IdleLands.git
+git clone https://github.com/<yourgithubname>/IdleLands.git
 cd IdleLands
 npm install
 npm start
