@@ -43,6 +43,6 @@ Survivalist | Experience 25 cataclysms | You gain 10% less XP, but you are more 
 Tank | Receive 200000 damage | You only choose tank classes
 TankSlayer | Kill 10 Tank-types | You are more likely to target Tank-type characters in combat
 Teleshy | Take 50 teleports | Teleports scare you, so no more of those
-TreasureHunter | Sell 1000 items | +0.05 itemFindRangeMultiplier per character level, you gain and lose 25% less XP and gold
+TreasureHunter | Sell 1000 items | +0.05 itemFindRangeMultiplier per character level, you gain and lose 50% less XP and gold
 Warmonger | Enter 10 battles | You are more likely to get into combat with monsters
 Wheelchair | Walk down stairs 5 times | You will no longer go up stairs, and are hesitant to go down stairs
