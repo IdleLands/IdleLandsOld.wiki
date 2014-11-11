@@ -9,19 +9,12 @@ crit | Critical chance +100*(crit modifiers present)
 dance | Dodging chance is doubled
 deadeye | Chance to overcome dodge is doubled
 defense | Dodge and hit avoid chance +10% per point of defense
-forsaken | Any `blessItem`, `flipStat`, or `forsakeItem` events will hit this item only
 glowing | Dodge, overcome dodge, hit, overcome hit, damage, minimum damage +5% per point of glowing
 offense | Minimum damage, maximum damage, hit chance, overcome dodge chance + 10% per point of offense
 power | +10% maximum damage
 prone | Chance to stun a foe for a turn
-sacred | This item cannot be affected by `blessItem`, `flipStat`, or `forsakeItem` events
 silver | +10% minimum damage
 vorpal | +50% minimum / maximum damage
-
-Special notes
--------------
-* If you have multiple `forsaken` items, one will be chosen at random.
-* If an item is both `sacred` and `forsaken`, `forsaken` will always apply first.
 
 OOC Prefixes
 ============
@@ -31,7 +24,15 @@ Name | Effect
 ---- | ------
 haste | You get +1 step per turn for each point of haste you have
 gold / goldPercent | Calculated like a stat, any time you get gold, you get a bonus (or reduction) depending on your gold value
+forsaken | Any `blessItem`, `flipStat`, or `forsakeItem` events will hit this item only
+sacred | This item cannot be affected by `blessItem`, `flipStat`, or `forsakeItem` events
 xp / xpPercent | Calculated like a stat, any time you get xp, you get a bonus (or reduction) depending on your xp value
+
+Special notes
+-------------
+* If you have multiple `forsaken` items, one will be chosen at random.
+* If an item is both `sacred` and `forsaken`, `forsaken` will always apply first.
+* Negative haste will always be counted as +0, so as to prevent players from being stuck.
 
 Want to add to this list?
 -------------------------
