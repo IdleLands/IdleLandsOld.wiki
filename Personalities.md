@@ -22,6 +22,7 @@ DPSSlayer | Kill 10 DPS-types | You are more likely to target DPS-type character
 Drunk | Level >= 18 | STR +10%, CON +5%, AGI +5%, INT -10%, WIS -10%, you never flee from combat, movements are more random (40% chance of continuing moving in direction chosen previously vs 80%(default)), you have bigger chance to hit the wall.
 Evil | No precondition | Evil aligned
 Explorer | Walk 100000 steps | All stats -10%, +5 XP on every `explorer` action, +50% to go up / down stairs
+Explosive | Use 175 skills | Very likely to use spells whenever possible in combat
 Good | No precondition | Good aligned
 Greedy | Gain gold 10000 times | You gain and lose 15% more gold in events, and you also gain/lose 15% less XP
 Hasty | Play for 2 hours | +2 haste, -2 offense/defense
