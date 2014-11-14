@@ -26,6 +26,7 @@ haste | You get +1 step per turn for each point of haste you have
 gold / goldPercent | Calculated like a stat, any time you get gold, you get a bonus (or reduction) depending on your gold value
 forsaken | Any `blessItem`, `flipStat`, or `forsakeItem` events will hit this item only
 sacred | This item cannot be affected by `blessItem`, `flipStat`, or `forsakeItem` events
+sentimentality | Does nothing except take up points on your item score
 xp / xpPercent | Calculated like a stat, any time you get xp, you get a bonus (or reduction) depending on your xp value
 
 Special notes
