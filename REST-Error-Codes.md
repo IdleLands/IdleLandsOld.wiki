@@ -61,6 +61,7 @@ Error Code | Action
 100 | Only one turn in the time limit
 101 | Only one character registration in the time limit
 102 | Turn taken successfully
+103 | Map retrieved successfully
 110 | Invalid priority specified
 111 | Invalid stat
 112 | Not enough priority points
