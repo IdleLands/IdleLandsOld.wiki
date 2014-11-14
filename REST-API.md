@@ -14,7 +14,7 @@ API Routes
 Verb | Route | Request Data | Return Data
 ---- | ----- | ------------ | -----------
 GET  | /img/tiles.png | {} | IdleLands Tileset
-POST | /game/map | {map} | {map-data}
+POST | /game/map | {map} | {map}
 POST | /game/battle | {battleId} | {battle}
 PUT  | /player/auth/register | {identifier, name, password} | {player, token}
 PATCH| /player/auth/password | {identifier, password, token} | {}
