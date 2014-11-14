@@ -68,3 +68,4 @@ Error Code | Action
 113 | Priority shift success
 120 | Battle not found
 121 | Battle found successfully
+122 | Battle ID not valid length
