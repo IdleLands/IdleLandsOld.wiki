@@ -37,7 +37,7 @@ Pacifist | Flee from combat once | You always flee combat, you get +5% XP for al
 Physical | Equip 50 items | +5% STR/DEX, -5% INT/WIS, prioritize physical items, and you will not change to a non-physical class
 ScaredOfTheDark | Walk up stairs 5 times | You will no longer go down stairs, more likely to go up stairs
 Seeker | Gain XP 100000 times | You gain and lose 15% more XP, and you also gain/lose 15% less gold
-Stingy | Equip 100 items | You never equip new items
+Stingy | Equip 100 items | You never equip new items, and are slightly more susceptible to switcheroos
 Support | Use 100 over-time spells | You only choose support classes
 SupportSlayer | Kill 10 Support-types | You are more likely to target Support-type characters in combat
 Survivalist | Experience 25 cataclysms | You gain 10% less XP, but you are more likely to flee combat if you are <10% HP
