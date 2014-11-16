@@ -33,8 +33,8 @@ Special notes
 -------------
 * If you have multiple `forsaken` items, one will be chosen at random.
 * If an item is both `sacred` and `forsaken`, `forsaken` will always apply first.
-* Negative haste will always be counted as +0, so as to prevent players from being stuck.
-* Haste will only give you XP for 5 steps, but you will still get to walk the remaining steps.
+* Negative `haste` will always be counted as +0, so as to prevent players from being stuck.
+* `haste` will only give you XP for 5 steps, but you will still get to walk the remaining steps.
 
 Want to add to this list?
 -------------------------
