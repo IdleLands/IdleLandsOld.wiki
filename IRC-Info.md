@@ -6,6 +6,7 @@ Currently the bot is running on these servers:
 * irc.esper.net
 * irc.snoonet.org
 * irc.opentrackers.org
+* 1 anonymous server
 
 Channels
 ========
