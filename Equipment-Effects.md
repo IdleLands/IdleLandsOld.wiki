@@ -1,3 +1,7 @@
+IMPORTANT
+=========
+This list is out of date. Please check the [doks](http://idlelands.github.io/IdleLands/#!/Item/Equipment%20Effects) for more, up to date info.
+
 Combat Prefixes
 ===============
 Some prefixes or items (most often the prefix is the same as the effect it represents) carry with them some special effects that take place in combat:
