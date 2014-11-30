@@ -7,6 +7,10 @@ Personalities can be added in IRC via `/msg IdleMaster !idle-personality add <Pe
 
 **You can select as many personalities as you want!**
 
+IMPORTANT
+=========
+This list is out of date. Please check the [doks](http://idlelands.github.io/IdleLands/#!/Player/Personalities) for more, up to date info.
+
 Personality | Requirements | Details
 ----------- | ------------ | -------
 Brave | Flee from combat once | You never flee from combat, you lose 10% more XP if you lose in combat, you get +5% STR
