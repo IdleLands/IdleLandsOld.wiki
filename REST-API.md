@@ -31,6 +31,7 @@ PUT  | /player/manage/priority/add | {identifier, stat, points, token} | {}
 POST | /player/manage/priority/remove | {identifier, stat, points, token} | {}
 PUT  | /player/manage/pushbullet/set | {identifier, apiKey, token} | {}
 POST | /player/manage/pushbullet/remove | {identifier, token} | {}
+PUT  | /player/manager/shop/buy | {identifier, shopSlot, token} | {player}
 PUT  | /player/manage/string/set | {identifier, type, msg, token} | {}
 POST | /player/manage/string/remove | {identifier, type, token} | {}
 
