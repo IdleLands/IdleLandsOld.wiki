@@ -8,6 +8,7 @@ Here are the prerequisites:
 * MongoDB, Git, and node.js (npm)
 * coffee-script (npm install -g coffee-script)
 * grunt (npm install -g grunt-cli)
+* redis (**only if you want to use the API on your local machine**)
 
 First, fork the repo (click Fork at the top of the screen).
 
