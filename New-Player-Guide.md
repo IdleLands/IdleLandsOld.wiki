@@ -61,3 +61,7 @@ FAQ
 **Q**: The bot isn't responding to my commands, what's up with that?
 
 **A**: The bot might be under a lot of stress. Wait until it's calmed down (ie, no combat!) and if you haven't gotten a message by then, let @seiyria or someone else know.
+
+**Q**: All of my personalities got turned off, what gives?
+
+**A**: You probably got mindwiped. It happens, though not very often. Lets hope your real mind remembers what your personalities were!
