@@ -20,7 +20,7 @@ PUT  | /player/auth/register | {identifier, name, password} | {player, token}
 PATCH| /player/auth/password | {identifier, password, token} | {}
 POST | /player/auth/login | {identifier, password} | {player, token}
 POST | /player/auth/logout | {identifier, token} | {}
-POST | /player/action/turn | {identifier, token} | {player}
+POST | /player/action/turn | {identifier, token} | {player, pet}
 PUT  | /player/manage/gender | {identifier, gender, token} | {}
 PUT  | /player/manage/inventory/add | {identifier, itemSlot, token} | {player}
 POST | /player/manage/inventory/sell | {identifier, invSlot, token} | {player}
@@ -35,6 +35,16 @@ POST | /player/manage/pushbullet/remove | {identifier, token} | {}
 PUT  | /player/manager/shop/buy | {identifier, shopSlot, token} | {player}
 PUT  | /player/manage/string/set | {identifier, type, msg, token} | {}
 POST | /player/manage/string/remove | {identifier, type, token} | {}
+PUT  | /pet/buy | {identifier, type, name, attrs} | {}
+POST | /pet/upgrade | {identifier, stat} | {}
+PUT  | /pet/feed | {identifier, gold} | {}
+PUT  | /pet/smart | {identifier, option, value} | {}
+PATCH| /pet/swap | {identifier, petId} | {}
+PUT  | /pet/inventory/give | {identifier, itemSlot} | {}
+POST | /pet/inventory/take | {identifier, itemSlot} | {}
+PATCH| /pet/inventory/sell | {identifier, itemSlot} | {}
+PUT  | /pet/inventory/equip | {identifier, itemSlot} | {}
+POST | /pet/inventory/unequip | {identifier, itemUid} | {}
 
 API Notes
 ---------
