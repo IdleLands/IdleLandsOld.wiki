@@ -14,4 +14,4 @@ There is a little bit of information required or optional by each of the things 
 * Doors are open-canvas. They can do pretty much everything that Treasure can.
 * Teleports need to specify either `toLoc` (this is a specified teleport location) or `destx`, `desty`, and `map` (the name of the map). There also has to be a `movementType` (either `ascend`, `descend`, `teleport`, or `fall`). Optionally, a `destName` can be specified - this would be the display name of the new location. They should be named, but that's optional. Here are some examples: 
 
-![](http://puu.sh/duGi6/02275c4a92.png =250x300) ![](http://puu.sh/duGYi/66b71b2b33.png =250x300)
+![](http://puu.sh/duGi6/02275c4a92.png =250x300)![](http://puu.sh/duGYi/66b71b2b33.png =250x300)
