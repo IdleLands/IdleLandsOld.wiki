@@ -21,7 +21,8 @@ PATCH| /player/auth/password | {identifier, password, token} | {}
 POST | /player/auth/login | {identifier, password} | {player, token}
 POST | /player/auth/logout | {identifier, token} | {}
 POST | /player/action/turn | {identifier, token} | {player, pet}
-PUT  | /player/manage/gender | {identifier, gender, token} | {}
+PUT  | /player/manage/gender/set | {identifier, gender, token} | {}
+PUT  | /player/manage/gender/remove| {identifier, token} | {}
 PUT  | /player/manage/inventory/add | {identifier, itemSlot, token} | {player}
 POST | /player/manage/inventory/sell | {identifier, invSlot, token} | {player}
 PATCH| /player/manage/inventory/swap | {identifier, invSlot, token} | {player}
