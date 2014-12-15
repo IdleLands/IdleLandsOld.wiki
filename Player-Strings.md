@@ -9,6 +9,7 @@ Here are some sample commands:
 /msg IdleMaster !idle-string set web I am t3h b3st!!11!
 /msg IdleMaster !idle-string set kill Neener neener, yer dead!
 /msg IdleMaster !idle-string set death Alas, I am slain!
+/msg IdleMaster !idle-string set flee Later, suckers!
 ```
 
 You can also set a special message for when you cast a spell, by using the class name of that spell followed by your message. For example, if you wanted to say "BUUUUUUUUUUUUUURN EVIL TROGLODYTE" any time you cast "triple fire," you would do this:
