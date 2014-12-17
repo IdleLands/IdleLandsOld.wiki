@@ -38,7 +38,9 @@ PUT  | /player/manage/string/set | {identifier, type, msg, token} | {}
 POST | /player/manage/string/remove | {identifier, type, token} | {}
 PUT  | /pet/buy | {identifier, type, name, attrs} | {}
 POST | /pet/upgrade | {identifier, stat} | {}
-PUT  | /pet/feed | {identifier, gold} | {}
+PUT  | /pet/feed | {identifier} | {}
+POST | /pet/takeGold | {identifier} | {}
+PATCH| /pet/class | {identifier, petClass} | {}
 PUT  | /pet/smart | {identifier, option, value} | {}
 PATCH| /pet/swap | {identifier, petId} | {}
 PUT  | /pet/inventory/give | {identifier, itemSlot} | {}
