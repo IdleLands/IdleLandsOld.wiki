@@ -25,7 +25,11 @@ Additionally, the community would appreciate if you give your feedback on [these
 
 Custom Strings
 ==============
-[Player strings](https://github.com/IdleLands/IdleLands/wiki/Player-Strings) are a way for a player to say things at certain times. Currently, you can only add strings for when you kill other players (`kill`), die in combat (`death`), and a tagline for the website (`web`). Check out the linked wiki page for more information.
+Player strings are a way for a player to say things at certain times. Currently, you can only add strings for when you kill other players (`kill`), die in combat (`death`), when you flee (`flee`) and a tagline for the website (`web`).
+
+You can also set a string for any time you cast a spell by using that spells name as a key. So, instead of `web`, you would use `TripleFire` for example.
+
+The doks can be found [here](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/idle-string).
 
 Personalities
 =============
