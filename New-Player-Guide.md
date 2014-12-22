@@ -4,28 +4,36 @@ _If you haven't yet joined an IRC channel for the game, check [this page](https:
 
 The first thing every new player should do is register a character. That's pretty simple, just do `/msg IdleMaster !idle-register YourCharacterName`. **Beware, if your nickname is the same as your character name, you will be getting a lot of nick alerts.**
 
-Idle Lands, while not very complex (since you just idle), does have some other facets that players should know about. Most namely, right now, the fact that you can add **personalities** and **player strings**. You can also set your **gender**, and manage a small **inventory** of items. Additionally, if you would like to change the stats you prioritize, you can distribute [**Priority Points**](https://github.com/IdleLands/IdleLands/wiki/Priority-Points). We also have support for [**PushBullet**](https://github.com/IdleLands/IdleLands/wiki/PushBullet-Integration).
+Idle Lands, while not very complex (since you just idle), does have some other facets that players should know about. Here is a brief listing of topics to browse:
 
-Later on, when you have more gold, you can also create a [guild](https://github.com/IdleLands/IdleLands/wiki/Guilds)!
+* Gender
+* Guilds
+* Inventory Management
+* Personalities
+* Pets
+* Priority Points
+* PushBullet
+* Secure Actions
+* FAQ
 
 If you're interested in knowing specifically what each stat does, check out [this page](https://github.com/IdleLands/IdleLands/wiki/Stats).
 
 Additionally, the community would appreciate if you give your feedback on [these issues](https://github.com/IdleLands/IdleLands/labels/needs%20discussion) - they need some discussion so we can figure out the best way to implement them. If you have a feature suggestion, feel free to add it to the tracker!
 
 Player Strings
---------------
+==============
 [Player strings](https://github.com/IdleLands/IdleLands/wiki/Player-Strings) are a way for a player to say things at certain times. Currently, you can only add strings for when you kill other players (`kill`), die in combat (`death`), and a tagline for the website (`web`). Check out the linked wiki page for more information.
 
 Personalities
--------------
+=============
 [Personalities](https://github.com/IdleLands/IdleLands/wiki/Personalities) are the current driving force that lets players control with a slight bit of granularity how their character is going to act. There are a plethora of personalities to choose from, but take care to read through the pre-requisites - not all personalities are free.
 
 Gender
-------
+======
 You can set your player gender. It affects what pronouns are used in events. Check [here](https://github.com/IdleLands/IdleLands/wiki/Gender) for more information.
 
 Inventory
----------
+=========
 If you find an item you want to hold on to (say it has a good luck score), and you don't want to worry about it being affected by a switcheroo, you'll want to add it to your [inventory](https://github.com/IdleLands/IdleLands/wiki/Inventory-Management).
 
 FAQ
