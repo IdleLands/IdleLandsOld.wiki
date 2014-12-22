@@ -13,9 +13,9 @@ Idle Lands, while not very complex (since you just idle), does have some other f
 * [Personalities](#personalities)
 * [Pets]
 * [Priority Points](#priority-points)
-* PushBullet
-* Secure Actions
-* FAQ
+* [PushBullet](#pushbullet)
+* [Secure Actions](#secure-actions)
+* [FAQ](#faq)
 
 Please note, all commands **should be prefixed with `/msg IdleMaster`** to make sure you're sending them to the right place.
 
@@ -79,6 +79,12 @@ Currently, we offer PushBullet integration as a means to keep up with your chara
 Want to use [PushBullet](https://www.pushbullet.com/)? Cool, that's easy to do. The API key from [here](https://www.pushbullet.com/account) is what's used in the pushbullet command.
 
 The doks can be found [here](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/idle-pushbullet).
+
+Secure Actions
+==============
+Secure actions allow you to set a password from IRC, with which you can access your character from other clients.
+
+The doks can be found [here](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/idle-secure).
 
 FAQ
 ===
