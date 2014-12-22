@@ -41,6 +41,12 @@ Guilds
 ======
 You can create guilds and eventually spend money on buffs for your guildmates. You can [create](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/Guild%20Creation), [manage](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/Guild%20Management), [leave/join](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/Guild%20Status), or [invite](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/Guild%20Invitations) people to your guild.
 
+Guilds require 100k to create, and the name must be between 3 and 50 characters.
+
+Guilds have 3 ranks: Owner, Admin, and Member. Owners and Admins are able to do any administrative action, however Admins cannot be kicked out of the guild unless they are demoted first.
+
+Obviously, if you are dissatisfied with your guild, you can leave it. If you are the owner of the guild, you will be disbanding the guild. You can forcibly disband the guild as well.
+
 Inventory Management
 ====================
 You can move items between your inventory and your equipment. If you find an item you want to hold on to (say it has a good luck score), and you don't want to worry about it being affected by a switcheroo, you'll want to add it to your inventory.
