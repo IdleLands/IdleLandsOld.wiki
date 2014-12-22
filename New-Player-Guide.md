@@ -21,8 +21,6 @@ Please note, all commands **should be prefixed with `/msg IdleMaster`** to make 
 
 If you're looking for more information on anything (commands are included), check the [doks](http://doks.idle.land).
 
-If you're interested in knowing specifically what each stat does, check out [this page](https://github.com/IdleLands/IdleLands/wiki/Stats).
-
 Additionally, the community would appreciate if you give your feedback on [these issues](https://github.com/IdleLands/IdleLands/labels/needs%20discussion) - they need some discussion so we can figure out the best way to implement them. If you have a feature suggestion, feel free to add it to the tracker!
 
 Custom Strings
@@ -123,3 +121,7 @@ FAQ
 **Q**: All of my personalities got turned off, what gives?
 
 **A**: You probably got mindwiped. It happens, though not very often. Lets hope your real mind remembers what your personalities were!
+
+**Q**: I have no idea what these stats do or mean.
+
+**A**: Fine observation point, reader! Though it wasn't a question, you can find more information on the stats [here](https://github.com/IdleLands/IdleLands/wiki/Stats).
