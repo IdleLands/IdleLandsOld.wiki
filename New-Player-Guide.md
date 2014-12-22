@@ -17,6 +17,8 @@ Idle Lands, while not very complex (since you just idle), does have some other f
 * Secure Actions
 * FAQ
 
+Please note, all commands **should be prefixed with `/msg IdleMaster`** to make sure you're sending them to the right place.
+
 If you're looking for more information on anything (commands are included), check the [doks](http://doks.idle.land).
 
 If you're interested in knowing specifically what each stat does, check out [this page](https://github.com/IdleLands/IdleLands/wiki/Stats).
