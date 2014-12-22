@@ -139,3 +139,7 @@ FAQ
 **Q**: Yo, what are all these weird things on my equipment?
 
 **A**: Those are equipment effects! You can find a full listing of them [here](http://idlelands.github.io/IdleLands/#!/Item/Equipment%20Effects). They do fun things!
+
+**Q**: I don't get how battles work. What are all these things happening?
+
+**A**: Well, battle is when parties come together and fight for glory. A lot of calculations happen and you can find out how they work [here](https://github.com/IdleLands/IdleLands/wiki/Battle-Calculations).
