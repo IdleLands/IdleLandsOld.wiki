@@ -6,6 +6,7 @@ The first thing every new player should do is register a character. That's prett
 
 Idle Lands, while not very complex (since you just idle), does have some other facets that players should know about. Here is a brief listing of topics to browse:
 
+* [Custom Strings](#player-strings)
 * Gender
 * Guilds
 * Inventory Management
@@ -20,7 +21,7 @@ If you're interested in knowing specifically what each stat does, check out [thi
 
 Additionally, the community would appreciate if you give your feedback on [these issues](https://github.com/IdleLands/IdleLands/labels/needs%20discussion) - they need some discussion so we can figure out the best way to implement them. If you have a feature suggestion, feel free to add it to the tracker!
 
-Player Strings
+Custom Strings
 ==============
 [Player strings](https://github.com/IdleLands/IdleLands/wiki/Player-Strings) are a way for a player to say things at certain times. Currently, you can only add strings for when you kill other players (`kill`), die in combat (`death`), and a tagline for the website (`web`). Check out the linked wiki page for more information.
 
