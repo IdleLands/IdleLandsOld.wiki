@@ -6,7 +6,7 @@ The first thing every new player should do is register a character. That's prett
 
 Idle Lands, while not very complex (since you just idle), does have some other facets that players should know about. Here is a brief listing of topics to browse:
 
-* [Custom Strings](#player-strings)
+* [Custom Strings](#custom-strings)
 * Gender
 * Guilds
 * Inventory Management
