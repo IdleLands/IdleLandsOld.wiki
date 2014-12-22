@@ -125,3 +125,11 @@ FAQ
 **Q**: I have no idea what these stats do or mean.
 
 **A**: Fine observation point, reader! Though it wasn't a question, you can find more information on the stats [here](https://github.com/IdleLands/IdleLands/wiki/Stats).
+
+**Q**: What is a `providence`?
+
+**A**: A providence is a great thing that is awesome and probably the worst thing on the planet in your equipment. It comes from the Fate Pools, and the only way to remove it is by finding a Fate Pool and getting lucky. Enjoy!
+
+**Q**: Yo, what are all these weird things on my equipment?
+
+**A**: Those are equipment effects! You can find a full listing of them [here](http://idlelands.github.io/IdleLands/#!/Item/Equipment%20Effects). They do fun things!
