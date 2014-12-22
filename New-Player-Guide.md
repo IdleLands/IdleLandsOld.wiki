@@ -1,18 +1,18 @@
 Welcome!
 ========
-_If you haven't yet joined an IRC channel for the game, check [this page](https://github.com/IdleLands/IdleLands/wiki/IRC-Info) for more info on where to go!_
+_If you haven't yet joined an IRC channel for the game, check [this page](https://github.com/IdleLands/IdleLands/wiki/IRC-Info) for more info on where to go! Also, this guide is more tailored for IRC users. However, the [FAQ](#faq) is very useful to everyone!_
 
 The first thing every new player should do is register a character. That's pretty simple, just do `/msg IdleMaster !idle-register YourCharacterName`. **Beware, if your nickname is the same as your character name, you will be getting a lot of nick alerts.**
 
 Idle Lands, while not very complex (since you just idle), does have some other facets that players should know about. Here is a brief listing of topics to browse:
 
 * [Custom Strings](#custom-strings)
-* Gender
-* Guilds
-* Inventory Management
-* Personalities
-* Pets
-* Priority Points
+* [Gender](#gender)
+* [Guilds](#guilds)
+* [Inventory Management](#inventory-management)
+* [Personalities](#personalities)
+* [Pets]
+* [Priority Points](#priority-points)
 * PushBullet
 * Secure Actions
 * FAQ
@@ -33,17 +33,52 @@ You can also set a string for any time you cast a spell by using that spells nam
 
 The doks can be found [here](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/idle-string).
 
-Personalities
-=============
-[Personalities](https://github.com/IdleLands/IdleLands/wiki/Personalities) are the current driving force that lets players control with a slight bit of granularity how their character is going to act. There are a plethora of personalities to choose from, but take care to read through the pre-requisites - not all personalities are free.
-
 Gender
 ======
-You can set your player gender. It affects what pronouns are used in events. Check [here](https://github.com/IdleLands/IdleLands/wiki/Gender) for more information.
+You can set your player gender. It affects what pronouns are used in events. The game recognizes `male`, `female`, and anything else is treated as `other`.
 
-Inventory
-=========
-If you find an item you want to hold on to (say it has a good luck score), and you don't want to worry about it being affected by a switcheroo, you'll want to add it to your [inventory](https://github.com/IdleLands/IdleLands/wiki/Inventory-Management).
+The doks can be found [here](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/idle-gender).
+
+Guilds
+======
+You can create guilds and eventually spend money on buffs for your guildmates. You can [create](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/Guild%20Creation), [manage](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/Guild%20Management), [leave/join](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/Guild%20Status), or [invite](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/Guild%20Invitations) people to your guild.
+
+Inventory Management
+====================
+You can move items between your inventory and your equipment. If you find an item you want to hold on to (say it has a good luck score), and you don't want to worry about it being affected by a switcheroo, you'll want to add it to your inventory.
+
+The doks can be found [here](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/idle-inventory).
+
+Personalities
+=============
+Personalities are the current driving force that lets players control with a slight bit of granularity how their character is going to act. There are a plethora of personalities to choose from, but take care to read through the pre-requisites - not all personalities are free.
+
+The doks can be found [here](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/idle-personality), and a listing of personalities can be found [here](http://idlelands.github.io/IdleLands/#!/Player/Personalities).
+
+Priority Points
+===============
+Priority points can be distributed to make your character prioritize certain stats more, which means you're more likely to get items with that particular stat. The stats you can choose from are:
+
+* str
+* agi
+* dex
+* con
+* wis
+* int
+
+You start with 1 point in each stat, and to re-distribute, you must first remove points from one stat to add them to another.
+
+Luck is *not* included, because everyone would always prioritize luck. 
+
+The doks can be found [here](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/idle-priority).
+
+PushBullet
+==========
+Currently, we offer PushBullet integration as a means to keep up with your character while you're on the go. Most people will use this with a ZNC and IRC, then just get notifications on their phone, but you can use it however. This guide will only go into how you do it with IRC; if you're using a different client, the method of adding an API key vary.
+
+Want to use [PushBullet](https://www.pushbullet.com/)? Cool, that's easy to do. The API key from [here](https://www.pushbullet.com/account) is what's used in the pushbullet command.
+
+The doks can be found [here](http://idlelands.github.io/IdleLands/#!/Client/IRC%20Commands/idle-pushbullet).
 
 FAQ
 ===
