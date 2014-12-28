@@ -53,6 +53,7 @@ API Notes
 ---------
 * **Every** API call will return an object that contains at least `code`, `message` and `isSuccess`. They are omitted for the sake of brevity. 
 * You do not have to log in after registering.
+* Conventionally, your identifier is <your-application>#<character-name>, but this is not enforced nor required. But if you're able, please do it.
 * Any time you are sent a `player` object, that is the cue that you should update your client.
 * The game recognizes genders "male" and "female" - all other genders are treated as "other."
 * Error codes can be found [here](https://github.com/IdleLands/IdleLands/wiki/REST-Error-Codes)
