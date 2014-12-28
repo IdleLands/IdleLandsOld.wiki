@@ -24,6 +24,8 @@ And you set it to something like Jester, Vampire Lord, Prisoner Shackle, Golden 
 
 Anything in the object layer can have `flavorText` set on it, and that will show up when looking at it from the web interface.
 
+If you want to force an event to happen (such as a level down, fate pool visit, or something), you can set `forceEvent` to the internal name used by the game (`providence`, `levelDown`, `battle`, etc).
+
 Some examples of things you can do here, are restrict teleports to having a certain boss killed (maybe there's some map progession), restrict doors from opening (except for Thieves, because they're awesome), restrict chests from being opened without their Key (which would be a collectible), or require some achievement to enter a new zone.
 
 You can specify any combination of those four requirements on anything.
