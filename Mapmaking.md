@@ -22,6 +22,8 @@ Now, onto the good stuff. Any interactable can specify whether or not their tile
 
 And you set it to something like Jester, Vampire Lord, Prisoner Shackle, Golden I. 
 
+Anything in the object layer can have `flavorText` set on it, and that will show up when looking at it from the web interface.
+
 Some examples of things you can do here, are restrict teleports to having a certain boss killed (maybe there's some map progession), restrict doors from opening (except for Thieves, because they're awesome), restrict chests from being opened without their Key (which would be a collectible), or require some achievement to enter a new zone.
 
 You can specify any combination of those four requirements on anything.
