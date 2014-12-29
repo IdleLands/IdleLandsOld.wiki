@@ -51,7 +51,8 @@ POST | /pet/inventory/unequip | {identifier, itemUid} | {}
 
 API Notes
 ---------
-* **Every** API call will return an object that contains at least `code`, `message` and `isSuccess`. They are omitted for the sake of brevity. 
+* **Every** API call will return an object that contains at least `code`, `message` and `isSuccess`. They are omitted for the sake of brevity.
+* Any API call involving a player will return `pet` (if the player has a pet) and `pets` (all of their unlocked pets).
 * You do not have to log in after registering.
 * Conventionally, your identifier is `<your-application>#<character-name>`, but this is not enforced nor required. But if you're able, please do it.
 * Any time you are sent a `player` object, that is the cue that you should update your client.
