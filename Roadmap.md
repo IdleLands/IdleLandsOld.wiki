@@ -1,0 +1,83 @@
+One thing that I definitely feel like I should be is transparent about progress with this game. I want to share and show where I want this game to go over time, and give a rough linear progression of how we'll get there. I'll first share a rough progression of features, then I'll go into further explanation of those features elsewhere.
+
+0. Allow players to submit custom content, and allow people to better moderate that content.
+1. Revamp Battles and Parties [issue](https://github.com/IdleLands/IdleLands/issues/630)
+2. Finish the Norkos World Map
+3. Allow players to get "Titles" [issue](https://github.com/IdleLands/IdleLands/issues/398)
+4. Guild Improvements [tag](https://github.com/IdleLands/IdleLands/labels/core%3Aguilds)
+5. New Classes [tag](https://github.com/IdleLands/IdleLands/labels/core%3Aclasses)
+6. Expand Post-level-100 content [issue](https://github.com/IdleLands/IdleLands/issues/515)
+7. Town Hall [issue](https://github.com/IdleLands/IdleLands/issues/637)
+8. Global Market [issue](https://github.com/IdleLands/IdleLands/issues/387)
+9. Trade Skills
+10. Quests [issue](https://github.com/IdleLands/IdleLands/issues/384)
+11. More Content (Maps, Bosses)
+
+Custom Content
+==============
+It would be a lot nicer if players could submit content and get credit for it. The base functionality for this is in place -- we just need to have a nice interface for players to do this. This will be finished up shortly.
+
+Revamp Battles and Parties
+==========================
+The current party / battle setup is very clunky from the backend perspective, and should be tidied up. Battles don't happen nearly as often as they should, and sometimes they aren't even possible. Revamping these systems will allow the game to handle battles better, and possibly also make battles better balanced.
+
+Finishing Norkos Map
+====================
+The Norkos World Map is actually very close to complete. There are only a few more things that need to be done (finishing up the Frigri area), and Sedgwick has been manning the helm, so to speak, in this department. The complex parts are on the way, but after that, Norkos will be done!
+
+Titles
+======
+I want players to be able to have titles that they can proudly display for having met certain achievements. These titles can range from acquisition methods of "getting X pet" to "kill Y super powerful boss" to "explore all maps in Z world" -- and all of them in that regard are valuable and very able to be flaunted.
+
+Guild Improvements
+==================
+Guilds, right now, are a very small part of IdleLands. They're not implemented anywhere except IRC, and as such, they're not quite to the point of global consumption -- I don't feel that they do enough yet. Guild buffs are available currently, which let guildies put money into their guild vault, and buy buffs (+luck for 3 days, for example). However, there needs to be more to guilds: incrementals, guild bonuses to partying, guild shops, and more notifications of guild actions. Then they need to be implemented entirely into WebFE once we nail down all of the guild features and have them implemented successfully.
+
+New Classes
+===========
+Currently, there are a few classes in the tracker. Thankfully, there are a [lot of class ideas I would like to implement](https://docs.google.com/document/d/1YZEvYc9zOEA_Rtjc3DqvrFcnR318_Lp6agdh3drIbag/edit#heading=h.oichfkmf60au) ... eventually, of course. Each world map will have some unique classes to that world, in addition to a base set of classes. I think a large variety of classes will benefit the game in the long run, especially given how unique classes can be, while still fitting into the IdleLands style.
+
+Post-100 Content
+================
+Unfortunately or not, there are currently some players that are at the point of being greater than level 100. All this means right now, is that events grant them very little XP, so levelups are very, very slow. Of course, this will need to be expanded on. There are several ways planned right now: a coliseum, better rewards for battles, and "prestige" or "prestige rewards." The coliseum would be a place where you can attempt to fight X battles for Y reward. If you win each battle, your reward payout is a lot better. If you lose at any time, you lose everything you would have gotten as a reward, plus a bit more. "Prestige rewards" (or, as they will probably be called: "ascensions") -- I'm not sure how these will work yet. Either you will need to find specific content to progress past a certain point, or you will reset your level to 1 with a slight bonus for the next iteration of play.
+
+Town Hall
+=========
+A Town Hall would be another way for players to spend money to advertise their guild, or themselves for a guild, or really, anything. It would be visible from a town, or on any of the web interfaces, and it would be another form of player communication.
+
+Global Market
+=============
+A global market would be a valuable addition to the game. Being able to sell pets, equipment, and eventually tradeskill-specific items would be a great way to get players to interact with each other. Of course, this is a massive undertaking, but the end result should be an open market that lets people do some really cool things. It's also possible we will allow people to invest in towns, shops, or the like, to increase the things that they can find in those respective areas.
+
+Trade Skills
+============
+With trade skills, anything is possible. I think it will push the game economy further, utilizing the global market to market goods. Some example trade skills are:
+
+* spellforging
+  * runes - taking one of your available spells, and making it into a rune, which would allow it to be imbued into an item. This could make spell power more widely accessible to melee classes even.
+  * scrolls - allowing anyone the ability to cast certain spells at a lesser proficiency. These would have a set number of charges and would break when they have no charges remaining.
+  * imbuing - taking a rune and putting it into a weapon. Only one rune can be present on a piece of equipment at any time, and runes may fire at different times depending on utilization (weapons fire on attack, armor fires when taking damage, other pieces can fire when they deflect an attack...).
+* forging
+  * armorcrafting - forging specific slots of armor - body, legs, feet, hands, head
+  * weaponcrafting - forging specific slots of weapons - mainhand, offhand
+  * charmcrafting - forging the rest of the slots - charm, neck, finger
+  * smelting - forging ore into ingots
+  * tanning - forging skins into hides
+  * tailoring - refining cloth
+  * cooking - making consumable food / drink out of collected materials
+* harvesting
+  * hunting - chance to collect skins while in forest / grassy regions
+  * mining - chance to collect mining materials while in cave / dirt regions
+  * fishing - chance to collect fishing materials while in wet areas / beach regions
+  * farming - chance to collect farming materials while in grassy or forested regions
+* bonecrafting - necromancers could use bones to summon minions
+
+There's also the possibility for other trade skills like engineering, taming, alchemy, chemistry, trapmaking, construction, and glassblowing, but there are no plans at this time.
+
+Quests
+======
+Quests would allow players to embark out into a specific area to kill bosses, or to find treasure. They could do this as a party or as a guild. There isn't very much planned yet, except to have them.
+
+More Content
+============
+There will be more worlds, and there will be more classes, and there will be more bosses. There are, currently, at least 5 worlds planned total, with about 50-70 dungeons spread across those worlds, and bosses are just everywhere. In time.
