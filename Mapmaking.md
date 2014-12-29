@@ -19,6 +19,7 @@ Now, onto the good stuff. Any interactable can specify whether or not their tile
 * `requireClass`
 * `requireCollectible`
 * `requireAchievement`
+* `requireHoliday`
 * `requireMap`
 * `requireRegion`
 
