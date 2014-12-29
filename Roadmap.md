@@ -12,6 +12,7 @@ One thing that I definitely feel like I should be is transparent about progress 
 9. Trade Skills
 10. Quests [issue](https://github.com/IdleLands/IdleLands/issues/384)
 11. More Content (Maps, Bosses)
+12. Game Architecture
 
 Custom Content
 ==============
@@ -76,8 +77,12 @@ There's also the possibility for other trade skills like engineering, taming, al
 
 Quests
 ======
-Quests would allow players to embark out into a specific area to kill bosses, or to find treasure. They could do this as a party or as a guild. There isn't very much planned yet, except to have them.
+Quests would allow players to embark out into a specific area to kill bosses, or to find treasure. They could do this as a party or as a guild. There isn't very much planned yet, except to have them. This will also involve making it so players can have AI to lead them places, which has a variety of uses.
 
 More Content
 ============
 There will be more worlds, and there will be more classes, and there will be more bosses. There are, currently, at least 5 worlds planned total, with about 50-70 dungeons spread across those worlds, and bosses are just everywhere. In time.
+
+Game Architecture
+=================
+As the game is right now, there needs to be a main server that runs the IRC version as well as the API server. The IRC version could very well remain as its own thing, but there needs to be a way to scale API servers and spread them out more, in case they crash. This would require a lot of research but it has to happen otherwise the game will not scale correctly.
