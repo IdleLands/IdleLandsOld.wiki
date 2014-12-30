@@ -1,6 +1,6 @@
 One thing that I definitely feel like I should be is transparent about progress with this game. I want to share and show where I want this game to go over time, and give a rough linear progression of how we'll get there. I'll first share a rough progression of features, then I'll go into further explanation of those features elsewhere.
 
-0. Allow players to submit custom content, and allow people to better moderate that content.
+0. ~~Allow players to submit custom content, and allow people to better moderate that content.~~
 1. Revamp Battles and Parties [issue](https://github.com/IdleLands/IdleLands/issues/630)
 2. Finish the Norkos World Map
 3. Allow players to get "Titles" [issue](https://github.com/IdleLands/IdleLands/issues/398)
