@@ -48,6 +48,9 @@ POST | /pet/inventory/take | {identifier, itemSlot} | {}
 PATCH| /pet/inventory/sell | {identifier, itemSlot} | {}
 PUT  | /pet/inventory/equip | {identifier, itemSlot} | {}
 POST | /pet/inventory/unequip | {identifier, itemUid} | {}
+PUT  | /custom/player/submit | {identifier, data: {type, content}} | {}
+PATCH| /custom/mod/approve | {identifier, ids} | {}
+PATCH| /custom/mod/reject  | {identifier, ids} | {}
 
 API Notes
 ---------
@@ -59,6 +62,7 @@ API Notes
 * The game recognizes genders "male" and "female" - all other genders are treated as "other."
 * Error codes can be found [here](https://github.com/IdleLands/IdleLands/wiki/REST-Error-Codes)
 * Pets can *always* have the Monster class, even if the player has not yet been that class.
+* Calls to `/custom/player/submit` are throttled at a minimum of 10 seconds, but scales upwards depending on the intensity of the possible spam.
 
 Sample Player Object
 --------------------
