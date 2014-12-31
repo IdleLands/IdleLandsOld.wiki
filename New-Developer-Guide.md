@@ -89,13 +89,3 @@ For a full list of functions you can call from the terminal, [please check the A
 
 ##Adding Achievements, Spells, Personalities, or Classes
 There should be a sufficient amount of examples that display mostly any existing situation in the code, but for reference, [here are all of the reduction calls in the game](https://github.com/IdleLands/IdleLands/wiki/Reduction-Calls#reductions). When in doubt, check out how an existing spell works!
-
-Content Development
-===================
-When creating events, take care to use variables to reference players and items. You can see a full list of event variables [here](https://github.com/IdleLands/IdleLands/wiki/Event-Variable-Replacement)!
-
-If you would like to examine the maps, they are created with [Tiled](http://www.mapeditor.org/).
-
-When creating items, note that there are a lot of variables you can use. You can use any of the [equipment effects](https://github.com/IdleLands/IdleLands/wiki/Equipment-Effects) (and set them to any number, regardless of whether they're a boolean or not), or any of the stats listed [here](https://github.com/IdleLands/IdleLands/wiki/Reduction-Calls#stats).
-
-If you want to create monsters, you can do a lot of similar things to them as you would items, except you can also assign monsters a class.
