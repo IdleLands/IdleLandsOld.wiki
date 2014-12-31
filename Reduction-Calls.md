@@ -61,21 +61,3 @@ Each of the following stats has both a reduction call, and a reductionPercent (b
 * heal
 * gold
 * xp
-* sentimentality
-* piety
-
-## Item Effects
-Each of the item effects also has an associated reduction. In some cases they will return the number, in other cases, it will return `true/false`.
-
-Item Effect | Returns
------------ | -------
-crit | int
-dance | bool
-deadeye | int
-defense | int
-glowing | int
-offense | int
-power | bool
-prone | bool
-silver | bool
-vorpal | bool
