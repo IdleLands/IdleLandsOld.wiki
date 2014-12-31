@@ -23,6 +23,8 @@ If you're looking for more information on anything (commands are included), chec
 
 Additionally, the community would appreciate if you give your feedback on [these issues](https://github.com/IdleLands/IdleLands/labels/needs%20discussion) - they need some discussion so we can figure out the best way to implement them. If you have a feature suggestion, feel free to add it to the tracker!
 
+Want to make some content? Check out [this guide](https://github.com/IdleLands/IdleLands/wiki/Content-Crafting)! We love new content submissions!
+
 Custom Strings
 ==============
 Player strings are a way for a player to say things at certain times. Currently, you can only add strings for when you kill other players (`kill`), die in combat (`death`), when you flee (`flee`) and a tagline for the website (`web`).
