@@ -17,4 +17,34 @@ Variable | Expansion
 %partyName | the name of the party involved in the event, passed in as `extra.partyName`
 %party | the string that represents the members of the party, passed in as `extra.party`
 
-It is planned to have other variables available as well, such as `$randomPlayerInGame`, `$person:1`, `$person:2`, `$person-team:1` to allow for random players to be picked from a given list. The exact syntax and breadth of this feature has not been fully decided.
+You can also specify dynamic variables, denoted with their encapsulation in `$`. They are split into domains, which have functions. You can also pass arguments to those functions (where applicable), and you can store results for later usage in a string. The general syntax is as follows:
+
+```
+$domain:function:arguments#cacheKey$
+```
+
+**Please note**, when specifying arguments, you should not put ANY spaces in your JSON. Additionally, all keys should be **single** quoted (not double quoted).
+
+However, some calls are extended to allow you to 'dig' into the parent, like the party call:
+```
+$random:party#0 party:member#0$
+```
+
+Below is a full listing of calls. Please note, anything in the `dict` domain can be lowercase or Capitalized to get an appropriately-cased word (ie, you can do `$dict:noun` or $dict:Noun$`).
+
+Call | Returns
+---- | -------
+$dict:adjective$ | A random adjective
+$dict:noun$ | A random, lowercase noun
+$dict:nouns$ | A random, lowercase, plural noun
+$dict:article$ | A random article
+$dict:conjunction$ | A random conjunction
+$dict:preposition$ | A random preposition
+$combat:party$ | A random party name
+$combat:party party:member$ | A random member from a random party
+
+**Additionally**, [the whole ChanceJS API](http://chancejs.com/) is available for use within the `chance` domain, ie, `$chance:name:{'middle':true}$
+
+CacheKey availability notes:
+* When dealing with parties, it is not guaranteed to have a party. Empty parties are replaced with placeholder text.
+* When dealing with party members, it is not guaranteed to have more than 1 member (located at `#0`). The leader will always be at position 0. If you dig too deep (ie, `#10` is probably too far), then you will get placeholder text.
