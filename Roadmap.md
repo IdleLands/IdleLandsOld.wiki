@@ -86,3 +86,7 @@ There will be more worlds, and there will be more classes, and there will be mor
 Game Architecture
 =================
 As the game is right now, there needs to be a main server that runs the IRC version as well as the API server. The IRC version could very well remain as its own thing, but there needs to be a way to scale API servers and spread them out more, in case they crash. This would require a lot of research but it has to happen otherwise the game will not scale correctly.
+
+It's possible that a good way to do this, at least for starters, is to offload some of the static assets that do not need the game running to a separate subdomain (static.idle.land) and have a loadbalancer running those nodes between N nodes. An example of these assets would be the maps, and the tileset. 
+
+It's not much, but it's better than nothing -- eventually, there will need to be a way to offload actual, running game API information to other servers, which will require some more thought.
