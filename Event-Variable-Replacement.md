@@ -46,9 +46,23 @@ $dict:conjunction$ | A random conjunction
 $dict:preposition$ | A random preposition
 $combat:party$ | A random party name
 $combat:party party:member$ | A random member from a random party
+$random:pet$ | A random pet name
+$random:activePet$ | A random, active pet name
+$random:deity$ | A random deity and their flavor text
+$random:guild$ | A random guild name
+$random:map$ | A random map
+$random:party$ | A random party name
+$random:party party:member$ | A random party member from a random party
+$random:item$ | A random item
+$random:item:{'type':itemType}$ | A random item of the type itemType
+$random:monster$ | A random monster name
+$random:ingredient$ | A random ingredient
+$random:ingredient:{'type':ingType}$ | A random ingredient of the type ingType
+$random:placeholder$ | A random piece of placeholder text
 
 **Additionally**, [the whole ChanceJS API](http://chancejs.com/) is available for use within the `chance` domain, ie, `$chance:name:{'middle':true}$`
 
 CacheKey availability notes:
 * When dealing with parties, it is not guaranteed to have a party. Empty parties are replaced with placeholder text.
+* When dealing with parties in combat, you are not guaranteed to have more than 2 parties.
 * When dealing with party members, it is not guaranteed to have more than 1 member (located at `#0`). The leader will always be at position 0. If you dig too deep (ie, `#10` is probably too far), then you will get placeholder text.
