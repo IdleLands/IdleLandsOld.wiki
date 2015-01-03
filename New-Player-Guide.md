@@ -114,6 +114,10 @@ FAQ
 
 **A**: **Absolutely not**. I run simulations for this game all the time, and players always, always make positive progress, no matter how long it takes. Hang in there!
 
+**Q**: Player Relativity? Item Relativity? Where's Einstein when you need him?
+
+**A**: Fear not, brave idler, for these are not nearly so complicated. Player Relativity is how good an items current score is, in comparison to your maximum equipment capabilities. Item relativity is how good an item is compared to when it was first found.
+
 **Q**: What's this perceived value and real value mumbo jumbo?
 
 **A**: Perceived value is the value of an item from the standpoint of your class (Mages prefer items with INT, Fighters prefer items with STR). The real value is an unbiased calculation of the score, and it is what determines if you can equip an item.
