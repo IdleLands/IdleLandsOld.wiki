@@ -22,6 +22,10 @@ Name: fearful fighting fighter
 Custom Content: str=100 startle=1 fear=1 level=50 class=Fighter
 ```
 
+Balancing Your Monsters
+---------------------------------
+Check out the [global analytics page](http://idle.land/s/analytics) (it might take a bit to load the chart) for the latest player data. Please use this when creating new monsters to ensure they fit for your desired monster level!
+
 Events
 ======
 Events are pretty much everything else -- they're what show up in your adventure log. They have a syntax that allows you to specify variables to make a coherent sentence. For a full listing of possible variables, please look [here](https://github.com/IdleLands/IdleLands/wiki/Event-Variable-Replacement), and check out the existing examples for what events typically look like.
