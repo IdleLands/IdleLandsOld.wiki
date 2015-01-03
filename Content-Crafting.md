@@ -22,6 +22,8 @@ Name: fearful fighting fighter
 Custom Content: str=100 startle=1 fear=1 level=50 class=Fighter
 ```
 
+A full list of classes can be found [here](http://idlelands.github.io/IdleLands/#!/Player/Classes).
+
 Balancing Your Monsters
 ---------------------------------
 Check out the [global analytics page](http://idle.land/s/analytics) (it might take a bit to load the chart) for the latest player data. Please use this when creating new monsters to ensure they fit for your desired monster level!
