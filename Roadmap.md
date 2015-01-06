@@ -91,6 +91,10 @@ It's possible that a good way to do this, at least for starters, is to offload s
 
 It's not much, but it's better than nothing -- eventually, there will need to be a way to offload actual, running game API information to other servers, which will require some more thought.
 
-Consider removing identifiers; they only cause confusion. Instead, require clients to send their identifier separately so clients can still be counted, but only require a name. This would require a lot of stupid internal changes, though. One important thing that has to be taken note of is differentiating IRC servers.
+* Consider removing identifiers; they only cause confusion. Instead, require clients to send their identifier separately so clients can still be counted, but only require a name. This would require a lot of stupid internal changes, though. One important thing that has to be taken note of is differentiating IRC servers.
 
-Consider using something like Protocol Buffers or Websockets going forward, for clients.
+* Consider splitting off the IRC portion into its own standalone client. To broadcast, though, websockets may have to be used. If we use websockets for persistent connections in the future, then that is not a problem anyway. A benefit here, is that the bot will not disconnect and take the game with it. It would be one less thing to worry about on the server.
+
+* Consider making a remote-debugging REPL that can connect to the game (requires authentication).
+
+* Consider using something like Protocol Buffers or Websockets going forward, for clients.
