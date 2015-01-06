@@ -149,3 +149,7 @@ FAQ
 **Q**: I don't get how battles work. What are all these things happening?
 
 **A**: Well, battle is when parties come together and fight for glory. A lot of calculations happen and you can find out how they work [here](https://github.com/IdleLands/IdleLands/wiki/Battle-Calculations).
+
+**Q**: So I had this really cool item, and then something replaced it! Why did that happen, and what happened to the old item?
+
+**A**: Well, cool as it may be, there's always something cooler! You found something that **your character** thinks is better than the item that got replaced. The numbers don't lie! Speaking of numbers not lying -- your old item got sold to a wandering merchant that's always right behind you, so your old item is gone into the abyss.
