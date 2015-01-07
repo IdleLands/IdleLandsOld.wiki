@@ -95,6 +95,8 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 
 * Consider splitting off the IRC portion into its own standalone client. To broadcast, though, websockets may have to be used. If we use websockets for persistent connections in the future, then that is not a problem anyway. A benefit here, is that the bot will not disconnect and take the game with it. It would be one less thing to worry about on the server.
 
+* Consider that the only thing that both servers need are a list of online players, and a similar message queue. Servers can act mostly independently of others with this information. It's possible that players could be "logged in" on all servers, but only take turns on one server, and the end result is effectively the same.
+
 * Consider making a remote-debugging REPL that can connect to the game (requires authentication).
 
 * Consider using something like Protocol Buffers or Websockets going forward, for clients.
