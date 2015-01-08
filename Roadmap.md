@@ -100,3 +100,5 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 * Consider making a remote-debugging REPL that can connect to the game (requires authentication).
 
 * Consider using something like Protocol Buffers or Websockets going forward, for clients.
+
+* Consider putting Mongo on a separate server from the game.
