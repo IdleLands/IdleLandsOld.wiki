@@ -1,3 +1,5 @@
+Layers
+======
 On the map, there are a lot of things to explain. There are layers, and on each layer, there can be any number of regions, interactables, or terrain.
 
 * The bottom-most layer is Terrain. On this, there is nothing collidable.
@@ -5,6 +7,8 @@ On the map, there are a lot of things to explain. There are layers, and on each 
 * The third layer is the Interactables layer. On this, you will find things like Bosses, Doors, Teleports, Collectibles, Treasure, and Trainers.
 * The fourth -- and optional -- layer is the Regions layer. Here, you will find squares that denote certain map regions. They're mostly cosmetic, but they have to have a name.
 
+Required Information
+====================
 There is a little bit of information required or optional by each of the things on the Interactables layer.
 
 * Trainers simply need their name to correspond with the class that they are. The Mage trainer for example, is named `Mage`, and has the type `Trainer`.
@@ -33,3 +37,15 @@ And you set it to something like Jester, Vampire Lord, Prisoner Shackle, Golden 
 Some examples of things you can do here, are restrict teleports to having a certain boss killed (maybe there's some map progession), restrict doors from opening (except for Thieves, because they're awesome), restrict chests from being opened without their Key (which would be a collectible), or require some achievement to enter a new zone.
 
 You can specify any combination of those four requirements on anything.
+
+Verifications
+=============
+All of the content will go through a verification check when a pull request is submitted, and it must conform to these requirements:
+
+* All boss parties must have valid members.
+* All boss treasure (collectibles, items) must have a dropPercent such that 0 < dropPercent <= 100.
+* All bosses and boss parties must be on the map. Bosses included in a party do not need to also be on the map, just the party.
+* All treasure chests must be on the map.
+* All treasure in chests must be valid.
+* All teleports must lead to non-dense tiles that are within the boundaries of the map.
+* All staircases must lead to a matching staircase (ie, if you are going down, the teleport should drop you on a tile that goes up). This does not apply to teleports or falls.
