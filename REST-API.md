@@ -38,6 +38,7 @@ POST | /player/manage/title/remove | {identifier, token} | {}
 PUT  | /player/manager/shop/buy | {identifier, shopSlot, token} | {player}
 PUT  | /player/manage/string/set | {identifier, type, msg, token} | {}
 POST | /player/manage/string/remove | {identifier, type, token} | {}
+POST | /player/action/teleport | {identifier, newLoc, token} | {}
 PUT  | /pet/buy | {identifier, type, name, attrs} | {}
 POST | /pet/upgrade | {identifier, stat} | {}
 PUT  | /pet/feed | {identifier} | {}
