@@ -11,7 +11,7 @@ One thing that I definitely feel like I should be is transparent about progress 
 8. Global Market [issue](https://github.com/IdleLands/IdleLands/issues/387)
 9. Trade Skills
 10. Quests [issue](https://github.com/IdleLands/IdleLands/issues/384)
-11. More Content (Maps, Bosses)
+11. More Content (Maps, Bosses) / Finish existing content (Monsters)
 12. Game Architecture
 
 Custom Content
@@ -79,9 +79,11 @@ Quests
 ======
 Quests would allow players to embark out into a specific area to kill bosses, or to find treasure. They could do this as a party or as a guild. There isn't very much planned yet, except to have them. This will also involve making it so players can have AI to lead them places, which has a variety of uses.
 
-More Content
-============
+More Content / Fix Existing Content
+===================================
 There will be more worlds, and there will be more classes, and there will be more bosses. There are, currently, at least 5 worlds planned total, with about 50-70 dungeons spread across those worlds, and bosses are just everywhere. In time.
+
+All the existing monsters should also be finished up and given stats, so the game can more easily handle them. Most are fine, but maybe there should be an automated tool or something on the website that shows a table of level 1-100 avg for each of the basic stats (plus showing HP / MP).
 
 Game Architecture
 =================
