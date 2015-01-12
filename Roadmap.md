@@ -102,3 +102,5 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 * Consider using something like Protocol Buffers or Websockets going forward, for clients.
 
 * Consider putting Mongo on a separate server from the game.
+
+* Split out IdleLands into an external kurea module, and split out IdleLandsHelp as well into a separate repo
