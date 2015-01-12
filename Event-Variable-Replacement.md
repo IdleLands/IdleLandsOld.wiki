@@ -5,6 +5,7 @@ Some events have custom text to indicate what happened, and who it happened to, 
 Variable | Expansion
 -------- | ---------
 %player  | the name of the player involved in the event (if any)
+%pet     | the name of the players pet, or placeholder text if the player doesn't have a pet
 %hisher  | the gender of the player involved in the event, in the form of "his", "her", or "their"
 %himher  | the gender of the player involved in the event, in the form of "him", "her", or "theirs"
 %hishers | the gender of the player involved in the event, in the form of "his", "hers", or "theirs"
