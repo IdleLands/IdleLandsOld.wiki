@@ -6,6 +6,8 @@ Variable | Expansion
 -------- | ---------
 %player  | the name of the player involved in the event (if any)
 %pet     | the name of the players pet, or placeholder text if the player doesn't have a pet
+%guild   | the name of the current players guild, or a random guild if the player is not in a guild
+%guildMember | a random member from the current players guild, or a random player if not in a guild
 %hisher  | the gender of the player involved in the event, in the form of "his", "her", or "their"
 %himher  | the gender of the player involved in the event, in the form of "him", "her", or "theirs"
 %hishers | the gender of the player involved in the event, in the form of "his", "hers", or "theirs"
