@@ -7,6 +7,11 @@ On the map, there are a lot of things to explain. There are layers, and on each 
 * The third layer is the Interactables layer. On this, you will find things like Bosses, Doors, Teleports, Collectibles, Treasure, and Trainers.
 * The fourth -- and optional -- layer is the Regions layer. Here, you will find squares that denote certain map regions. They're mostly cosmetic, but they have to have a name.
 
+**Be warned** -- not everything placed on the Interactables layer will be rendered. Only things with a gid in the following array will be rendered. To know what these are, please check [the GidMap](https://github.com/IdleLands/IdleLands/blob/master/src/map/Map.coffee).
+```
+[1, 2, 12, 13, 14, 15, 16, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 35, 37, 48, 51]
+```
+
 Required Information
 ====================
 There is a little bit of information required or optional by each of the things on the Interactables layer.
