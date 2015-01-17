@@ -1,3 +1,7 @@
+Introduction
+============
+To make maps, you need to use [Tiled](http://mapeditor.org).
+
 Layers
 ======
 On the map, there are a lot of things to explain. There are layers, and on each layer, there can be any number of regions, interactables, or terrain.
