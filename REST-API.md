@@ -72,7 +72,7 @@ API Notes
 * Any API call involving a player will return `pet` (if the player has a pet) and `pets` (all of their unlocked pets).
 * You do not have to log in after registering.
 * Conventionally, your identifier is `<your-application>#<character-name>`, but this is not enforced nor required. But if you're able, please do it.
-* Any time you are sent a `player` object, that is the cue that you should update your client.
+* Any time you are sent a `player`, `guild`, or `guildInvites` object, that is the cue that you should update your client accordingly.
 * The game recognizes genders "male" and "female" - all other genders are treated as "other."
 * Error codes can be found [here](https://github.com/IdleLands/IdleLands/wiki/REST-Error-Codes)
 * Pets can *always* have the Monster class, even if the player has not yet been that class.
