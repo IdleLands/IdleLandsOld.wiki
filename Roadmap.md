@@ -101,6 +101,8 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 
 * Consider making a remote-debugging REPL that can connect to the game (requires authentication).
 
+* Consider a generic websockets integration that would allow for clients to get a live stream of all events in the game.
+
 * Consider using something like Protocol Buffers or Websockets going forward, for clients.
 
 * Consider putting Mongo on a separate server from the game.
