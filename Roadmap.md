@@ -13,6 +13,7 @@ One thing that I definitely feel like I should be is transparent about progress 
 10. Quests [issue](https://github.com/IdleLands/IdleLands/issues/384)
 11. More Content (Maps, Bosses) / Finish existing content (Monsters)
 12. Game Architecture
+13. Balancing & Launch
 
 Custom Content
 ==============
@@ -108,3 +109,15 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 * Consider putting Mongo on a separate server from the game.
 
 * Split out IdleLands into an external kurea module, and split out IdleLandsHelp as well into a separate repo
+
+Balancing & Launch
+==================
+
+* All classes should be re-evaluated and balanced as possible.
+* XP formula should probably be changed to make levelups slower.
+* BlessXP should give way, way less XP.
+* Battle should always calculate static XP gain / loss, and maybe add a small flux percent.
+* XP gain should actually rollover when gaining >100% XP, instead of just stopping.
+* Bosses should be scaled differently.
+
+Then, v1.0
