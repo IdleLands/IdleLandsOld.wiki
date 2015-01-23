@@ -11,11 +11,6 @@ On the map, there are a lot of things to explain. There are layers, and on each 
 * The third layer is the Interactables layer. On this, you will find things like Bosses, Doors, Teleports, Collectibles, Treasure, and Trainers.
 * The fourth -- and optional -- layer is the Regions layer. Here, you will find squares that denote certain map regions. They're mostly cosmetic, but they have to have a name.
 
-**Be warned** -- not everything placed on the Interactables layer will be rendered. Only things with a gid in the following array will be rendered. To know what these are, please check [the GidMap](https://github.com/IdleLands/IdleLands/blob/master/src/map/Map.coffee).
-```
-[1, 2, 12, 13, 14, 15, 16, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 35, 37, 48, 51]
-```
-
 Required Information
 ====================
 There is a little bit of information required or optional by each of the things on the Interactables layer.
@@ -46,6 +41,12 @@ And you set it to something like Jester, Vampire Lord, Prisoner Shackle, Golden 
 Some examples of things you can do here, are restrict teleports to having a certain boss killed (maybe there's some map progession), restrict doors from opening (except for Thieves, because they're awesome), restrict chests from being opened without their Key (which would be a collectible), or require some achievement to enter a new zone.
 
 You can specify any combination of those four requirements on anything.
+
+If you want to make your teleport have a custom message when teleporting a player, you can specify anything (ie, instead of `Sedgwick ascends to Norkos.` you could have `Sedgwick ends up lost on Idle Island.` The syntax for specifying this is as follows:
+
+```
+%playerName ends up lost on %destName.
+```
 
 Verifications
 =============
