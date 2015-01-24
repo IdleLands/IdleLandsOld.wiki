@@ -15,11 +15,11 @@ Now, for "Custom Content" -- you can use any combination of these things:
 * [equipment effects](http://idlelands.github.io/IdleLands/#!/Item/Equipment%20Effects)
 * [stats](https://github.com/IdleLands/IdleLands/wiki/Reduction-Calls#stats)
 
-Monsters are a more specific form of custom content; they need a bit more information. You need to specify a `level` and, optionally, a `class` (which is *case sensitive*!), so a Custom Content Monster might look like this:
+Monsters are a more specific form of custom content; they need a bit more information. You need to specify a `level` and, optionally, a `class` (which is *case sensitive*!) and `gender`, so a Custom Content Monster might look like this:
 
 ```
 Name: fearful fighting fighter
-Custom Content: str=100 startle=1 fear=1 level=50 class=Fighter
+Custom Content: str=100 startle=1 fear=1 level=50 class=Fighter gender=male
 ```
 
 A full list of classes can be found [here](http://idlelands.github.io/IdleLands/#!/Player/Classes).
