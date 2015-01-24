@@ -9,6 +9,8 @@ There are also some API limits:
 
 These limits only apply to each individual user of the client, not the client as a whole, so you can definitely have concurrent users for your client.
 
+The base API url is http://api.idle.land -- feel free to use this for testing! Just don't make too many characters, please.
+
 API Routes
 ----------
 Verb | Route | Request Data | Return Data
