@@ -24,7 +24,7 @@ Player Analytics         |  ✗   | ✗ | ✗ | ✓ | ✗
 World Map Explorer       |  ✗   | ✗ | ✗ | ✓ | ✗
 
 ```
-* - is command based, not GUI based
-** - Partially
+*  - is command based, not GUI based
+** - Partially supported
 ✝ - Also has every other players adventure log.
 ```
