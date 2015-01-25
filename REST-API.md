@@ -40,6 +40,7 @@ POST | /player/manage/title/remove | {identifier, token} | {}
 PUT  | /player/manager/shop/buy | {identifier, shopSlot, token} | {player}
 PUT  | /player/manage/string/set | {identifier, type, msg, token} | {}
 POST | /player/manage/string/remove | {identifier, type, token} | {}
+POST | /player/manage/tax | {identifier, taxPercent} | {}
 POST | /player/action/teleport | {identifier, newLoc, token} | {}
 PUT  | /pet/buy | {identifier, type, name, attrs} | {}
 POST | /pet/upgrade | {identifier, stat} | {}
@@ -63,6 +64,7 @@ POST | /guild/manage/demote | {identifier, memberName} | {}
 POST | /guild/manage/kick | {identifier, memberName} | {}
 POST | /guild/manage/donate | {identifier, gold} | {}
 POST | /guild/manage/buff | {identifier, type, tier} | {}
+POST | /guild/manage/tax | {identifier, taxPercent} | {}
 PUT  | /custom/player/submit | {identifier, data: {type, content}} | {}
 POST | /custom/mod/list | {identifier} | {customs}
 PATCH| /custom/mod/approve | {identifier, ids} | {}
