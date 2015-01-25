@@ -2,7 +2,20 @@ So you want a bit more in-depth information about adding content to Idle Lands? 
 
 Code Development
 ================
-##Setup
+##Easy Setup
+Prerequisites: [Git](http://git-scm.com/), [Vagrant](https://www.vagrantup.com/). Make sure you install Git Bash!
+
+First, fork the repo (click Fork at the top-right of the screen). Then, clone your repository to your machine locally.
+
+Open a Git Bash terminal in the root of your repository. This will take a while:
+```
+vagrant up
+vagrant ssh
+```
+
+There you have it, it's installed! Just run `npm start` and the game will be running!
+
+##More In-depth Setup
 Here are the prerequisites:
 
 * MongoDB, Git, and node.js (npm)
@@ -30,7 +43,22 @@ While writing code, make sure it passes `coffeelint` -- the easy shortcut for th
 
 ##Debugging
 
-While running LocalTest.coffee, you may press [ENTER] to enter an interactive session. This will pause the execution and allow you to execute code. By calling `getWrapper()`, you will be able to access the IdleGameWrapper object. You can get a direct hold on the current game instance with `inst()` and a reference to the API object with `api()`.
+While running LocalTest.coffee, you may press [ENTER] to enter an interactive session. This will pause the execution and allow you to execute code. Here are a list of commands you can use while in this state:
+
+* `c` continue the game
+* `exit` exit the game
+* `api()` access the raw API object
+* `inst()` access the raw Game object
+* `pm()` access the raw PlayerManager object
+* `petm()` access the raw PetManager object
+* `player()` access the Player API directly
+* `game()` access the Game API directly
+* `gm()` access the GM API directly
+* `pname(playername)` get the player object named playername
+* `gname(guildname)` get the guild object with the name guildname
+* `pid(playerid)` get the player object with the identifier playerid
+* `event(playername, eventtype)` run the event eventtype for the player named playername
+* `gevent(eventtype)` run the global event eventtype
 
 ###Game Speed
 Currently the game speed is set to 1ms, meaning it runs approximately 10000 times faster than the actual game in IRC. If you want to slow this down a bit (maybe to observe movement patterns, or just to slow it down a bit), modify the LocalTest file, near the top, DELAY_INTERVAL, and set that to the time interval you'd like to have. **Please do not commit changes to this file unless you're changing something else**.
