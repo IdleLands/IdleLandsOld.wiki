@@ -110,7 +110,7 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 
 * Consider making it possible to add a Last-Modified header to the game, to not spend more bandwidth than necessary.
 
-* Split out IdleLands into an external kurea module, and split out IdleLandsHelp as well into a separate repo
+* Split out IdleLands into an external kurea module
 
 Balancing & Launch
 ==================
