@@ -85,4 +85,4 @@ API Notes
 
 Sample Player Object
 --------------------
-If you would like to see a sample player object, check [this hastebin](http://hastebin.com/ibuquxekuy.dos).
+If you would like to see a sample player object, check [this hastebin](http://hastebin.com/fuhejacumu.dos).
