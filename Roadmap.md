@@ -121,5 +121,6 @@ Balancing & Launch
 * Battle should always calculate static XP gain / loss, and maybe add a small flux percent.
 * XP gain should actually rollover when gaining >100% XP, instead of just stopping.
 * Bosses should be scaled differently.
+* Achievements should be reassessed; based on where players are now, requirements may need to change. Dominus is a good example of one that should change: currently, someone has Dominus XVIII; I can see it being reasonable to cut it to half that and double the requirements inbetween levels, or maybe something more serious to make it more valuable (and take up less space).
 
 Then, v1.0
