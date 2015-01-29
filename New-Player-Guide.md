@@ -153,3 +153,7 @@ FAQ
 **Q**: So I had this really cool item, and then something replaced it! Why did that happen, and what happened to the old item?
 
 **A**: Well, cool as it may be, there's always something cooler! You found something that **your character** thinks is better than the item that got replaced. The numbers don't lie! Speaking of numbers not lying -- your old item got sold to a wandering merchant that's always right behind you, so your old item is gone into the abyss.
+
+**Q**: What does praying to RNGesus do, and what is superstition?
+
+**A**: I'm afraid I've got no idea what you're talking about, sorry!
