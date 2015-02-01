@@ -56,6 +56,7 @@ Error Code | Action
 73 | Successful kick
 74 | Successful disband
 75 | Successful logger level
+76 | Successful clear log
 95 | Successful string update
 97 | Successful gender update
 99 | Successful pushbullet update
@@ -71,3 +72,4 @@ Error Code | Action
 121 | Battle found successfully
 122 | Battle ID not valid length
 130 | Unknown logger name
+131 | Error clearing log
