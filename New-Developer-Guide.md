@@ -60,6 +60,9 @@ While running LocalTest.coffee, you may press [ENTER] to enter an interactive se
 * `event(playername, eventtype)` run the event eventtype for the player named playername
 * `gevent(eventtype)` run the global event eventtype
 
+###Web Debugging
+If you'd prefer to use a web interface for debugging, point your browser to `localhost:7965`. The default login credentials are `admin`/`password`. You can use all of the above commands, except you'll have to preface them with `idle.`, ie, `idle.pname('Danret')`.
+
 ###Game Speed
 Currently the game speed is set to 1ms, meaning it runs approximately 10000 times faster than the actual game in IRC. If you want to slow this down a bit (maybe to observe movement patterns, or just to slow it down a bit), modify the LocalTest file, near the top, DELAY_INTERVAL, and set that to the time interval you'd like to have. **Please do not commit changes to this file unless you're changing something else**.
 
