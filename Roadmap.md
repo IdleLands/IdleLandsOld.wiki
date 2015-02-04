@@ -108,6 +108,10 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 
 * Consider making it possible to add a Last-Modified header to the game, to not spend more bandwidth than necessary.
 
+* Consider using [cluster](https://meteorhacks.com/cluster-a-different-kind-of-load-balancer-for-meteor.html) for the idle.land instances.
+
+* Consider using Mongo 3.0
+
 * Split out IdleLands into an external kurea module
 
 Balancing & Launch
