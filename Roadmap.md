@@ -112,6 +112,8 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 
 * Consider using Mongo 3.0
 
+* Consider using a message queue (like [this](https://www.npmjs.com/package/rsmq)) to talk between servers.
+
 * Split out IdleLands into an external kurea module
 
 Balancing & Launch
