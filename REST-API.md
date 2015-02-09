@@ -57,6 +57,7 @@ POST | /pet/inventory/unequip | {identifier, itemUid} | {}
 PUT  | /guild/create | {identifier, guildName} | {}
 POST | /guild/leave | {identifier} | {}
 PUT  | /guild/disband | {identifier} | {}
+PUT  | /guild/move | {identifier, newLoc} | {}
 PUT  | /guild/invite/player | {identifier, invName} | {}
 POST | /guild/invite/manage | {identifier, accepted, guildName} | {}
 POST | /guild/manage/promote | {identifier, memberName} | {}
@@ -65,6 +66,8 @@ POST | /guild/manage/kick | {identifier, memberName} | {}
 POST | /guild/manage/donate | {identifier, gold} | {}
 POST | /guild/manage/buff | {identifier, type, tier} | {}
 POST | /guild/manage/tax | {identifier, taxPercent} | {}
+PUT  | /guild/building/construct | {identifier, building, slot} | {}
+POST | /guild/building/upgrade | {identifier, building} | {}
 PUT  | /custom/player/submit | {identifier, data: {type, content}} | {}
 POST | /custom/redeem | {identifier, crierId, giftId} | {}
 POST | /custom/mod/list | {identifier} | {customs}
