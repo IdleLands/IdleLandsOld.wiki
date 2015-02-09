@@ -40,6 +40,7 @@ Best Practices
 
 Things to Note
 ==============
+* `blast` events happen every hour. One event is chosen randomly out of all available events that have blast set.
 * I do not yet have my own url shortening service. If this feature is hotly used, I will make my own url shortener, with analytics about your events included. These analytics are things I keep track of already: how many duplicate clicks there were, how many gifts were awarded, the overall reach of your campaign, etc.
 * If you are not using `paid=1`, then your gold will be deducted automatically upon submission, and is not refundable. The gold cost is calculated as viewsDesired*gift. If viewsDesired is <100, it is assumed to be 100. If gift is omitted, for calculation purposes, it will be 100. Otherwise, your gift will cost 100 gold + your original gift per person.
 * Your event will be reviewed when it is seen, but feel free to prod a content moderator to look at it. 
