@@ -116,6 +116,8 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 
 * Split out IdleLands into an external kurea module
 
+* Consider removing extraneous fields from the player / pet object (EventEmitter stuff, other temporary fields)
+
 * Consider making everything stateless. Quoth Stephen:
 
 > Because tentatively, it sounds like all the crap you do in terms of tweaking etc, should just be pushing into an API to update say ... a document in couch DB, and then another process handles the turn business, reading that couch document, doing the turn, then persisting the updated document back. (the reason for couch or similar is the REST API, and usually JSON document format)
