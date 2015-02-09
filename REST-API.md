@@ -66,6 +66,7 @@ POST | /guild/manage/donate | {identifier, gold} | {}
 POST | /guild/manage/buff | {identifier, type, tier} | {}
 POST | /guild/manage/tax | {identifier, taxPercent} | {}
 PUT  | /custom/player/submit | {identifier, data: {type, content}} | {}
+POST | /custom/redeem | {identifier, crierId, giftId} | {}
 POST | /custom/mod/list | {identifier} | {customs}
 PATCH| /custom/mod/approve | {identifier, ids} | {}
 PATCH| /custom/mod/reject  | {identifier, ids} | {}
