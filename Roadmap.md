@@ -114,7 +114,7 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 
 * Consider using a message queue (like [this](https://www.npmjs.com/package/rsmq)) to talk between servers.
 
-* Split out IdleLands into an external kurea module
+* Split out IdleLands into an external kurea module, and refactoring all of the redundant code away.
 
 * Consider removing extraneous fields from the player / pet object (EventEmitter stuff, other temporary fields)
 
