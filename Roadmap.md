@@ -130,6 +130,7 @@ Balancing & Launch
 * All classes should be re-evaluated and balanced as possible.
 * XP formula should probably be changed to make levelups slower.
 * BlessXP should give way, way less XP.
+* Player classes should utilize more events in interesting ways (sell cost reductions, etc).
 * Battle should always calculate static XP gain / loss, and maybe add a small flux percent.
 * XP gain should actually rollover when gaining >100% XP, instead of just stopping.
 * Bosses should be scaled differently.
