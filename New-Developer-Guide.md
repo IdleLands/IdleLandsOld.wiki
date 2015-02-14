@@ -109,5 +109,5 @@ For a full list of functions you can call from the terminal, [please check the A
 
 **Please leave your game run for an hour or so in the console when you add a new class, spell, or otherwise, so the game can test it in numerous situations. You don't have to watch it, just make sure it doesn't crash.**
 
-##Adding Achievements, Spells, Personalities, or Classes
-There should be a sufficient amount of examples that display mostly any existing situation in the code, but for reference, [here are all of the reduction calls in the game](https://github.com/IdleLands/IdleLands/wiki/Reduction-Calls#reductions). When in doubt, check out how an existing spell works!
+##Adding Achievements, Spells, Personalities, Regions, Classes, or Anything That Is In Code
+There should be a sufficient amount of examples that display mostly any existing situation in the code, but for reference, [here are all of the reduction calls in the game](https://github.com/IdleLands/IdleLands/blob/master/docs/REDUCTION.md). When in doubt, check out how an existing spell works!
