@@ -45,4 +45,5 @@ Things to Note
 * If you are not using `paid=1`, then your gold will be deducted automatically upon submission, and is not refundable. The gold cost is calculated as viewsDesired*gift. If viewsDesired is <100, it is assumed to be 100. If gift is omitted, for calculation purposes, it will be 100. Otherwise, your gift will cost 100 gold + your original gift per person.
 * Your event will be reviewed when it is seen, but feel free to prod a content moderator to look at it. 
 * Your event is **not guaranteed to be seen**.
+* Your event **will not** show up in the general event feed (ie, on the frontpage of [WebFE](http://webfe.idle.land). If this is a hotly requested feature, it can be added.
 * The system will be revised as feedback comes in. If you like / dislike something, speak up!
