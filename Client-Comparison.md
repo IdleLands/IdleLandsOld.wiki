@@ -22,7 +22,7 @@ Guild Comparisons        |  ✗   | ✗ | ✗ | ✓ | ✗
 Player Comparisons       |  ✗   | ✗ | ✗ | ✓ | ✗
 Player Analytics         |  ✗   | ✗ | ✗ | ✓ | ✗
 World Map Explorer       |  ✗   | ✗ | ✗ | ✓ | ✗
-Global Event Feed        |  ✗   | ✗ | ✓ | ✗ | ✗
+Global Event Feed        |  ✓   | ✗ | ✓ | ✗ | ✗
 
 ```
 *  - is command based, not GUI based
