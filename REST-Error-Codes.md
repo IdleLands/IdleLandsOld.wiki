@@ -74,3 +74,4 @@ Error Code | Action
 122 | Battle ID not valid length
 130 | Unknown logger name
 131 | Error clearing log
+999 | Technical error
