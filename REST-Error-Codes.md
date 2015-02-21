@@ -57,6 +57,7 @@ Error Code | Action
 74 | Successful disband
 75 | Successful logger level
 76 | Successful clear log
+77 | Successful auto renew
 95 | Successful string update
 97 | Successful gender update
 99 | Successful pushbullet update
