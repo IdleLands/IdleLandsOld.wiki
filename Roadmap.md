@@ -5,15 +5,16 @@ One thing that I definitely feel like I should be is transparent about progress 
 2. Finish the Norkos World Map
 3. ~~Allow players to get "Titles" [issue](https://github.com/IdleLands/IdleLands/issues/398)~~
 4. Guild Improvements [tag](https://github.com/IdleLands/IdleLands/labels/core%3Aguilds)
-5. New Classes [tag](https://github.com/IdleLands/IdleLands/labels/core%3Aclasses)
 6. Expand Post-level-100 content [issue](https://github.com/IdleLands/IdleLands/issues/515)
 7. Town Hall [issue](https://github.com/IdleLands/IdleLands/issues/637)
 8. Global Market [issue](https://github.com/IdleLands/IdleLands/issues/387)
-9. Trade Skills
+9. Trade Skills (maybe)
 10. Quests [issue](https://github.com/IdleLands/IdleLands/issues/384)
 11. More Content (Maps, Bosses) / Finish existing content (Monsters)
-12. Game Architecture
+5. New Classes [tag](https://github.com/IdleLands/IdleLands/labels/core%3Aclasses)
+12. Game Architecture [issue](https://github.com/IdleLands/IdleLands/issues/770)
 13. Balancing & Launch
+14. Revisit & Revamp
 
 Custom Content
 ==============
@@ -51,6 +52,8 @@ Global Market
 =============
 A global market would be a valuable addition to the game. Being able to sell pets, equipment, and eventually tradeskill-specific items would be a great way to get players to interact with each other. Of course, this is a massive undertaking, but the end result should be an open market that lets people do some really cool things. It's also possible we will allow people to invest in towns, shops, or the like, to increase the things that they can find in those respective areas.
 
+For the original implementation, only equipment will be sold and it will only be sold via the guild player shop.
+
 Trade Skills
 ============
 With trade skills, anything is possible. I think it will push the game economy further, utilizing the global market to market goods. Some example trade skills are:
@@ -79,6 +82,8 @@ There's also the possibility for other trade skills like engineering, taming, al
 Quests
 ======
 Quests would allow players to embark out into a specific area to kill bosses, or to find treasure. They could do this as a party or as a guild. There isn't very much planned yet, except to have them. This will also involve making it so players can have AI to lead them places, which has a variety of uses.
+
+Fame (#627) should also be implemented here.
 
 More Content / Fix Existing Content
 ===================================
@@ -127,6 +132,7 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 Balancing & Launch
 ==================
 
+* Combat should be fixed where possible.
 * All classes should be re-evaluated and balanced as possible.
 * XP formula should probably be changed to make levelups slower.
 * BlessXP should give way, way less XP.
@@ -136,4 +142,16 @@ Balancing & Launch
 * Bosses should be scaled differently.
 * Achievements should be reassessed; based on where players are now, requirements may need to change. Dominus is a good example of one that should change: currently, someone has Dominus XVIII; I can see it being reasonable to cut it to half that and double the requirements inbetween levels, or maybe something more serious to make it more valuable (and take up less space).
 
-Then, v1.0
+Then, v1.0.
+
+Revisit & Revamp
+================
+
+Some systems will need to be revisited after launch to re-evaluate the possibilities with them. There are a ton of dependencies within the current roadmap that cannot be done, simply because they depend on something that comes after them. Some examples:
+
+* Guild building: Greenhouse depends on Usable Items (#537)
+* Guild building: Guild Raid Simulator depends on Guild Raids (#731)
+* Guild building: Stables depends on being able to transfer pets (which will come with Global Market)
+* Guild trophies (#754) depends on Global Market, Fame (#627)
+* Pet selling depends on Global Market
+* Usable Item selling depends on Global Market
