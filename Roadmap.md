@@ -48,6 +48,8 @@ Town Hall
 =========
 A Town Hall would be another way for players to spend money to advertise their guild, or themselves for a guild, or really, anything. It would be visible from a town, or on any of the web interfaces, and it would be another form of player communication.
 
+Also, it would be good to show people their expired towncrier events here.
+
 Global Market
 =============
 A global market would be a valuable addition to the game. Being able to sell pets, equipment, and eventually tradeskill-specific items would be a great way to get players to interact with each other. Of course, this is a massive undertaking, but the end result should be an open market that lets people do some really cool things. It's also possible we will allow people to invest in towns, shops, or the like, to increase the things that they can find in those respective areas.
