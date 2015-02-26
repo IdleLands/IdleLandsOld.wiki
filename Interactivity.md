@@ -5,7 +5,7 @@ Outside of idling, you can interact with these things:
   * Sell old equipment
   * Give equipment to your pet
 
-* Your pet
+* Your pet (after you unlock them!)
   * Buy new pets
   * Upgrade pets
   * Manage pet inventories / equipment
