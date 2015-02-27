@@ -32,4 +32,4 @@ Check out the [global analytics page](http://idle.land/s/analytics) (it might ta
 
 Events
 ======
-Events are pretty much everything else -- they're what show up in your adventure log. They have a syntax that allows you to specify variables to make a coherent sentence. For a full listing of possible variables, please look [here](https://github.com/IdleLands/IdleLands/wiki/Event-Variable-Replacement), and check out the existing examples for what events typically look like.
+Events are pretty much everything else -- they're what show up in your adventure log. They have a syntax that allows you to specify variables to make a coherent sentence. For a full listing of possible variables, please look [here](https://github.com/IdleLands/IdleLands/blob/master/docs/EVENTVAR.md), and check out the existing examples for what events typically look like.
