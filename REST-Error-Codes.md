@@ -58,6 +58,7 @@ Error Code | Action
 75 | Successful logger level
 76 | Successful clear log
 77 | Successful auto renew
+78 | No Academy built
 95 | Successful string update
 97 | Successful gender update
 99 | Successful pushbullet update
