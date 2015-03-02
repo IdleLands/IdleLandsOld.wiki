@@ -6,7 +6,7 @@ One thing that I definitely feel like I should be is transparent about progress 
 3. ~~Allow players to get "Titles" [issue](https://github.com/IdleLands/IdleLands/issues/398)~~
 4. Guild Improvements [tag](https://github.com/IdleLands/IdleLands/labels/core%3Aguilds)
 6. Expand Post-level-100 content [issue](https://github.com/IdleLands/IdleLands/issues/515)
-7. Town Hall [issue](https://github.com/IdleLands/IdleLands/issues/637)
+7. Town Hall [issue](https://github.com/IdleLands/IdleLands/issues/871)
 10. Quests [issue](https://github.com/IdleLands/IdleLands/issues/384)
 8. Global Market [issue](https://github.com/IdleLands/IdleLands/issues/387)
 9. Trade Skills (maybe)
