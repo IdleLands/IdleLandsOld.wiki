@@ -4,7 +4,7 @@ A Class is a profession that is held by a character, and they can exhibit [any n
 
 Class = require "./../base/Class" # Require the base Class
 
-class MyClass extends Class       # Class delcaration
+class MyClass extends Class       # Class declaration
 
   baseHp: 70                      # This is the base HP for this class
   baseHpPerLevel: 20              # This is how much HP this class gets per level
