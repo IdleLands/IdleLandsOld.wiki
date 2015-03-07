@@ -107,6 +107,8 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 
 * Consider that the only thing that both servers need are a list of online players, and a similar message queue. Servers can act mostly independently of others with this information. It's possible that players could be "logged in" on all servers, but only take turns on one server, and the end result is effectively the same.
 
+* Consider making all REST calls only return based on the components they affect; there isn't necessarily always a need to return the whole guild, player, or pet.
+
 * Consider a generic websockets integration that would allow for clients to get a live stream of all events in the game.
 
 * Consider using something like Protocol Buffers or Websockets going forward, for clients.
