@@ -105,9 +105,9 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 
 * Consider splitting off the IRC portion into its own standalone client. To broadcast, though, websockets may have to be used. If we use websockets for persistent connections in the future, then that is not a problem anyway. A benefit here, is that the bot will not disconnect and take the game with it. It would be one less thing to worry about on the server.
 
-* Consider that the only thing that both servers need are a list of online players, and a similar message queue. Servers can act mostly independently of others with this information. It's possible that players could be "logged in" on all servers, but only take turns on one server, and the end result is effectively the same.
+* Consider that the only thing that both servers need are a list of online players, and a similar message queue. Servers can act mostly independently of others with this information. It's possible that players could be "logged in" on all servers, but only take turns on one server, and the end result is effectively the same. It's possible we could even forego some of this information if we could get one idlemaster reading the oplog of the database, and have the database have an expiry on messages so they don't clog the game.
 
-* Consider making all REST calls only return based on the components they affect; there isn't necessarily always a need to return the whole guild, player, or pet.
+* Consider making all REST calls only return based on the components they affect; there isn't necessarily always a need to return the whole guild, player, or pet. This should at the very least be optional for backwards compatibility.
 
 * Consider a generic websockets integration that would allow for clients to get a live stream of all events in the game.
 
