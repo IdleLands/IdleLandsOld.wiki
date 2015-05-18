@@ -3,11 +3,11 @@ So you want a bit more in-depth information about adding content to Idle Lands? 
 Code Development
 ================
 ##Easy Setup
-Prerequisites: [Git](http://git-scm.com/), [Vagrant](https://www.vagrantup.com/). Make sure you install Git Bash!
+Prerequisites: [Git](http://git-scm.com/), [Vagrant](https://www.vagrantup.com/). Make sure you install Git Bash (if you're on Windows)!
 
 First, fork the repo (click Fork at the top-right of the screen). Then, clone your repository to your machine locally.
 
-Open a Git Bash terminal in the root of your repository. This will take a while:
+Open a terminal in the root of your repository. This will take a while:
 ```
 vagrant up
 vagrant ssh
