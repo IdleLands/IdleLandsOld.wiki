@@ -133,6 +133,8 @@ It's not much, but it's better than nothing -- eventually, there will need to be
 
 > Then the only remaining issue is communicating the turn update to the client.
 
+* Consider making an IRC management panel and specialized bots to deploy/remove a certain server, and set certain variables. This would make it much easier to add the game to new servers, as well as maintain, remove, and update settings for them. Settings include: bot name, proxy message bot name, server, channel, proxy channel, and bot rate limit. Not much else should be needed.
+
 Balancing & Launch
 ==================
 
